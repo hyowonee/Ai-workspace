@@ -1,32 +1,32 @@
 {
-  "updated_at_utc": "2026-12-05 10:30:20 UTC",
+  "updated_at_utc": "2026-12-05 19:07:34 UTC",
   "items": [
     {
-      "title": "Militants kill 5 at Barrick’s Pakistan gold mine, foreign hostages held, 950 rescued",
+      "title": "OpenAI, Anthropic speed up efforts to prevent cryptography attacks",
+      "link": "https://www.investing.com/news/stock-market-news/openai-anthropic-speed-up-efforts-to-prevent-cryptography-attacks-5069120",
+      "summary": "",
+      "title_ko": "OpenAI, Anthropic, 암호화 공격 방지를 위한 노력 가속화",
+      "summary_ko": ""
+    },
+    {
+      "title": "Anthropic and OpenAI say AI models found encryption flaws",
+      "link": "https://www.investing.com/news/stock-market-news/anthropic-and-openai-say-ai-models-found-encryption-flaws-5069107",
+      "summary": "",
+      "title_ko": "앤트로픽과 OpenAI, AI 모델이 암호화 결함을 발견했다고 밝혀",
+      "summary_ko": ""
+    },
+    {
+      "title": "One Australian, two South African nationals among eight killed in Pakistan’s Barrick’s gold mine attack",
       "link": "https://www.investing.com/news/stock-market-news/militants-take-hostages-at-barrick-mining-project-in-pakistan-5068269",
       "summary": "",
-      "title_ko": "무장괴한들이 배릭의 파키스탄 금광에서 5명을 살해하고 외국인 인질을 붙잡았으며 950명을 구조했습니다.",
+      "title_ko": "파키스탄 배릭(Barrick) 금광 공격으로 사망한 8명 중 호주인 1명, 남아프리카공화국인 2명 포함",
       "summary_ko": ""
     },
     {
-      "title": "TSMC says it has not increased investment in Arizona factory",
-      "link": "https://www.investing.com/news/stock-market-news/tsmc-says-it-has-not-increased-investment-in-arizona-factory-5068464",
+      "title": "China-linked hackers behind AI-powered breaches at US agencies, NYT reports",
+      "link": "https://www.investing.com/news/stock-market-news/anthropic-and-openai-systems-vulnerable-to-chinese-state-hackers-ft-reports-5067924",
       "summary": "",
-      "title_ko": "TSMC, 애리조나 공장 투자액 증액 없었다고 밝혀",
-      "summary_ko": ""
-    },
-    {
-      "title": "Nvidia delays 10-Q, admits management failings as scrutiny over Huang mounts",
-      "link": "https://www.investing.com/news/stock-market-news/nvidia-likely-to-delay-its-quarterly-financial-report-semafor-reports-5067539",
-      "summary": "",
-      "title_ko": "엔비디아, 10-Q 보고서 제출 지연. 황 CEO에 대한 조사 강화 속 경영진의 실수 인정",
-      "summary_ko": ""
-    },
-    {
-      "title": "Jensen Huang left many questions unanswered when lawmakers queried Nvidia CEO",
-      "link": "https://www.investing.com/news/stock-market-news/us-lawmakers-release-transcript-of-nvidia-ceo-huangs-tuesday-testimony-5068359",
-      "summary": "",
-      "title_ko": "젠슨 황, 의원들의 질문에 많은 부분을 답변하지 않음",
+      "title_ko": "뉴욕타임스, 중국과 연계된 해커들이 미국 정부 기관에서 AI 기반 침해 행위를 저질렀다고 보도",
       "summary_ko": ""
     },
     {
@@ -40,14 +40,14 @@
       "title": "US farm income drops nearly 15% despite surging government payments",
       "link": "https://www.investing.com/news/economic-indicators/us-farm-income-drops-nearly-15-despite-surging-government-payments-5067840",
       "summary": "",
-      "title_ko": "미국 농가 소득, 정부 보조금 급증에도 불구하고 거의 15% 하락",
+      "title_ko": "미국 농가 소득, 정부 보조금 급증에도 불구하고 거의 15% 감소",
       "summary_ko": ""
     },
     {
       "title": "Trump gets taste of more aggressive Congress a month before Democrats take over",
       "link": "https://www.investing.com/news/economic-indicators/congress-embraces-oversight-of-nvidia-after-years-of-deference-to-trump-5065932",
       "summary": "",
-      "title_ko": "트럼프 대통령, 민주당이 하원을 장악하기 한 달 전부터 더욱 공격적인 의회를 경험하다",
+      "title_ko": "트럼프 대통령, 민주당이 하원을 장악하기 한 달 전부터 더욱 공격적인 의회의 모습을 경험하다",
       "summary_ko": ""
     },
     {

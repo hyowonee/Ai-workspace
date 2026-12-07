@@ -1,32 +1,46 @@
 {
-  "updated_at_utc": "2026-12-07 09:32:12 UTC",
+  "updated_at_utc": "2026-12-07 23:38:59 UTC",
   "items": [
     {
-      "title": "Israel’s Eisenkot announces new government, set to unseat Netanyahu",
-      "link": "https://www.investing.com/news/stock-market-news/israels-eisenkot-faces-deadline-in-bid-to-end-netanyahu-era-5069441",
+      "title": "Nvidia lawyer says Megaspeed raised no ’red flags’ during customer review",
+      "link": "https://www.investing.com/news/stock-market-news/nvidia-lawyer-says-megaspeed-raised-no-red-flags-during-customer-review-5071965",
       "summary": "",
-      "title_ko": "이스라엘의 아이젠코트, 네타냐후를 축출할 새로운 정부 구성 발표",
+      "title_ko": "Nvidia 변호사, 고객 검토 과정에서 Megaspeed가 '위험 신호'를 보이지 않았다고 밝혀",
       "summary_ko": ""
     },
     {
-      "title": "OMV jumps as J.P. Morgan backs diesel exposure, strong cash generation",
-      "link": "https://www.investing.com/news/stock-market-news/omv-jumps-as-jp-morgan-backs-diesel-exposure-strong-cash-generation-5070244",
+      "title": "Ford hit with US lawsuits over Bronco, Escape SUV recalls",
+      "link": "https://www.investing.com/news/stock-market-news/ford-hit-with-us-lawsuits-over-bronco-escape-suv-recalls-5072087",
       "summary": "",
-      "title_ko": "JP모건이 디젤 노출 및 강력한 현금 창출을 지지하면서 OMV 주가 급등",
+      "title_ko": "포드, 브롱코·이스케이프 SUV 리콜 관련 미국 소송에 휘말려",
       "summary_ko": ""
     },
     {
-      "title": "Deutsche Bank cuts Hermes, LVMH ratings as luxury outlook darkens",
-      "link": "https://www.investing.com/news/stock-market-news/deutsche-bank-cuts-hermes-lvmh-targets-as-luxury-outlook-darkens-5070197",
+      "title": "Tripadvisor names board member Alex Dichter interim CEO",
+      "link": "https://www.investing.com/news/stock-market-news/tripadvisor-names-board-member-alex-dichter-interim-ceo-5072113",
       "summary": "",
-      "title_ko": "명품 업계 전망이 어두워지면서 도이체방크가 에르메스, LVMH의 신용등급을 하향 조정했습니다.",
+      "title_ko": "트립어드바이저, 이사회 멤버인 알렉스 디히터(Alex Dichter)를 임시 CEO로 임명",
       "summary_ko": ""
     },
     {
-      "title": "Nvidia falls after DOJ investigates Alice Huang over alleged foreign agent ties",
-      "link": "https://www.investing.com/news/stock-market-news/doj-investigates-alice-huang-over-alleged-foreign-agent-ties-cbs-reports-5069808",
+      "title": "Life Time stock drops 3% after announcing share offering",
+      "link": "https://www.investing.com/news/stock-market-news/life-time-stock-drops-3-after-announcing-share-offering-5072095",
       "summary": "",
-      "title_ko": "Nvidia, DOJ가 Alice Huang의 외국 에이전트 연계 의혹을 조사한 후 주가 하락",
+      "title_ko": "Life Time, 주식 매각 발표 후 주가 3% 하락",
+      "summary_ko": ""
+    },
+    {
+      "title": "Consumer Credit Growth Falls Short of Expectations, Signals Potential Slowdown",
+      "link": "https://www.investing.com/news/economic-indicators/consumer-credit-growth-falls-short-of-expectations-signals-potential-slowdown-93CH-5071680",
+      "summary": "",
+      "title_ko": "소비자 신용 증가율이 기대치에 미치지 못하며 잠재적 경기 둔화를 시사",
+      "summary_ko": ""
+    },
+    {
+      "title": "German industrial orders fall unexpectedly in October",
+      "link": "https://www.investing.com/news/economic-indicators/german-industrial-orders-fall-31-in-october-5070041",
+      "summary": "",
+      "title_ko": "10월 독일 산업 주문, 예상을 깨고 감소",
       "summary_ko": ""
     },
     {
@@ -37,24 +51,10 @@
       "summary_ko": ""
     },
     {
-      "title": "German industrial orders unexpectedly fell in October",
-      "link": "https://www.investing.com/news/economic-indicators/german-industrial-orders-fall-31-in-october-5070041",
-      "summary": "",
-      "title_ko": "10월 독일 산업 주문이 예상치 못하게 감소했다.",
-      "summary_ko": ""
-    },
-    {
       "title": "Singapore retail sales rise 1.5% in October, led by petrol stations",
       "link": "https://www.investing.com/news/economic-indicators/singapore-retail-sales-rise-15-in-october-led-by-petrol-stations-93CH-5069966",
       "summary": "",
       "title_ko": "싱가포르 소매 판매, 주유소 매출 증가에 힘입어 10월 1.5% 증가",
-      "summary_ko": ""
-    },
-    {
-      "title": "UAE non-oil growth hits 32-month high in November, PMI shows",
-      "link": "https://www.investing.com/news/economic-indicators/uae-nonoil-growth-hits-32month-high-in-november-pmi-shows-5069922",
-      "summary": "",
-      "title_ko": "UAE 비석유 부문 성장률, 11월에 32개월 만에 최고치 기록(PMI 발표)",
       "summary_ko": ""
     }
   ]

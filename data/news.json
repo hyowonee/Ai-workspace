@@ -1,60 +1,60 @@
 {
-  "updated_at_utc": "2026-12-07 00:30:49 UTC",
+  "updated_at_utc": "2026-12-07 09:32:12 UTC",
   "items": [
     {
-      "title": "DOJ investigates Alice Huang over alleged foreign agent ties, CBS reports",
+      "title": "Israel’s Eisenkot announces new government, set to unseat Netanyahu",
+      "link": "https://www.investing.com/news/stock-market-news/israels-eisenkot-faces-deadline-in-bid-to-end-netanyahu-era-5069441",
+      "summary": "",
+      "title_ko": "이스라엘의 아이젠코트, 네타냐후를 축출할 새로운 정부 구성 발표",
+      "summary_ko": ""
+    },
+    {
+      "title": "OMV jumps as J.P. Morgan backs diesel exposure, strong cash generation",
+      "link": "https://www.investing.com/news/stock-market-news/omv-jumps-as-jp-morgan-backs-diesel-exposure-strong-cash-generation-5070244",
+      "summary": "",
+      "title_ko": "JP모건이 디젤 노출 및 강력한 현금 창출을 지지하면서 OMV 주가 급등",
+      "summary_ko": ""
+    },
+    {
+      "title": "Deutsche Bank cuts Hermes, LVMH ratings as luxury outlook darkens",
+      "link": "https://www.investing.com/news/stock-market-news/deutsche-bank-cuts-hermes-lvmh-targets-as-luxury-outlook-darkens-5070197",
+      "summary": "",
+      "title_ko": "명품 업계 전망이 어두워지면서 도이체방크가 에르메스, LVMH의 신용등급을 하향 조정했습니다.",
+      "summary_ko": ""
+    },
+    {
+      "title": "Nvidia falls after DOJ investigates Alice Huang over alleged foreign agent ties",
       "link": "https://www.investing.com/news/stock-market-news/doj-investigates-alice-huang-over-alleged-foreign-agent-ties-cbs-reports-5069808",
       "summary": "",
-      "title_ko": "CBS 보도에 따르면, 법무부가 앨리스 황(Alice Huang)을 외국 에이전트와의 연관 혐의로 조사하고 있다고 합니다.",
+      "title_ko": "Nvidia, DOJ가 Alice Huang의 외국 에이전트 연계 의혹을 조사한 후 주가 하락",
       "summary_ko": ""
     },
     {
-      "title": "U.S. stock index futures rise on Nvidia relief; Fed rate hike in focus",
-      "link": "https://www.investing.com/news/stock-market-news/us-stock-index-futures-rise-on-nvidia-relief-fed-rate-hike-in-focus-5069805",
+      "title": "German factory orders fall 3.1% in October, dragged by autos",
+      "link": "https://www.investing.com/news/economic-indicators/german-factory-orders-fall-31-in-october-dragged-by-autos-93CH-5070064",
       "summary": "",
-      "title_ko": "엔비디아 실적 호조에 힘입어 미국 주식 지수 선물 상승, 연준 금리 인상에 이목 집중",
+      "title_ko": "독일 공장 주문, 자동차 부문 부진으로 10월 3.1% 감소",
       "summary_ko": ""
     },
     {
-      "title": "US stocks step toward era of endless trade",
-      "link": "https://www.investing.com/news/stock-market-news/us-stocks-step-toward-era-of-endless-trade-5069803",
+      "title": "German industrial orders unexpectedly fell in October",
+      "link": "https://www.investing.com/news/economic-indicators/german-industrial-orders-fall-31-in-october-5070041",
       "summary": "",
-      "title_ko": "미국 주식 시장, 무한 거래 시대에 한 걸음 더 다가서다",
+      "title_ko": "10월 독일 산업 주문이 예상치 못하게 감소했다.",
       "summary_ko": ""
     },
     {
-      "title": "Round-the-clock trading looms, bringing headaches and opportunities",
-      "link": "https://www.investing.com/news/stock-market-news/roundtheclock-trading-looms-bringing-headaches-and-opportunities-5069738",
+      "title": "Singapore retail sales rise 1.5% in October, led by petrol stations",
+      "link": "https://www.investing.com/news/economic-indicators/singapore-retail-sales-rise-15-in-october-led-by-petrol-stations-93CH-5069966",
       "summary": "",
-      "title_ko": "24시간 거래가 다가오면서 골칫거리와 기회가 함께 찾아옵니다.",
+      "title_ko": "싱가포르 소매 판매, 주유소 매출 증가에 힘입어 10월 1.5% 증가",
       "summary_ko": ""
     },
     {
-      "title": "Brazil’s trade surplus rises 33% as higher oil prices boost exports",
-      "link": "https://www.investing.com/news/economic-indicators/brazils-trade-surplus-rises-33-as-higher-oil-prices-boost-exports-5067866",
+      "title": "UAE non-oil growth hits 32-month high in November, PMI shows",
+      "link": "https://www.investing.com/news/economic-indicators/uae-nonoil-growth-hits-32month-high-in-november-pmi-shows-5069922",
       "summary": "",
-      "title_ko": "유가 상승으로 수출이 증가하면서 브라질의 무역 흑자 33% 증가",
-      "summary_ko": ""
-    },
-    {
-      "title": "US farm income drops nearly 15% despite surging government payments",
-      "link": "https://www.investing.com/news/economic-indicators/us-farm-income-drops-nearly-15-despite-surging-government-payments-5067840",
-      "summary": "",
-      "title_ko": "미국 농가 소득, 정부 보조금 급증에도 불구하고 거의 15% 감소",
-      "summary_ko": ""
-    },
-    {
-      "title": "Trump gets taste of more aggressive Congress a month before Democrats take over",
-      "link": "https://www.investing.com/news/economic-indicators/congress-embraces-oversight-of-nvidia-after-years-of-deference-to-trump-5065932",
-      "summary": "",
-      "title_ko": "트럼프 대통령, 민주당이 하원을 장악하기 한 달 전부터 더욱 공격적인 의회의 모습을 경험하다",
-      "summary_ko": ""
-    },
-    {
-      "title": "US consumer sentiment improves further in early December",
-      "link": "https://www.investing.com/news/economic-indicators/us-consumer-sentiment-improves-further-in-early-december-5067678",
-      "summary": "",
-      "title_ko": "12월 초 미국 소비자 심리 추가 개선",
+      "title_ko": "UAE 비석유 부문 성장률, 11월에 32개월 만에 최고치 기록(PMI 발표)",
       "summary_ko": ""
     }
   ]

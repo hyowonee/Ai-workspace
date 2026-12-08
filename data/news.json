@@ -1,32 +1,46 @@
 {
-  "updated_at_utc": "2026-12-08 10:12:44 UTC",
+  "updated_at_utc": "2026-12-08 22:00:30 UTC",
   "items": [
     {
-      "title": "US in talks with Glencore, First Quantum to build copper smelter, FT reports",
-      "link": "https://www.investing.com/news/stock-market-news/us-in-talks-with-glencore-first-quantum-to-build-copper-smelter-ft-reports-5072529",
+      "title": "Jana builds stake in Regal Rexnord, sees room for shares to rise",
+      "link": "https://www.investing.com/news/stock-market-news/jana-builds-stake-in-regal-rexnord-sees-room-for-shares-to-rise-5074811",
       "summary": "",
-      "title_ko": "미국, 글렌코어 및 퍼스트 퀀텀과 구리 제련소 건설 협상 중 - FT 보도",
+      "title_ko": "Jana, Regal Rexnord 지분 매입... 주가 상승 여지 있다고 판단",
       "summary_ko": ""
     },
     {
-      "title": "Dassault hits highest since April on J.P. Morgan’s India Rafale deal optimism",
-      "link": "https://www.investing.com/news/stock-market-news/dassault-hits-highest-since-april-on-jp-morgans-india-rafale-deal-optimism-5072927",
+      "title": "Democratic lawmakers seek aviation reforms after increasing travel delays",
+      "link": "https://www.investing.com/news/stock-market-news/senator-says-congress-must-get-answers-from-airline-ceos-on-nightmare-state-of-us-air-travel-5074389",
       "summary": "",
-      "title_ko": "다쏘, JP모건의 인도 라팔 거래 낙관론에 힘입어 4월 이후 최고치 기록",
+      "title_ko": "여행 지연 증가에 따라 민주당 의원들이 항공 개혁 추진",
       "summary_ko": ""
     },
     {
-      "title": "Why is NVIDIA stock climbing today?",
-      "link": "https://www.investing.com/news/stock-market-news/why-is-nvidia-stock-climbing-today-93CH-5072904",
+      "title": "Lululemon cuts annual revenue forecast, plans to exit footwear business",
+      "link": "https://www.investing.com/news/stock-market-news/lululemon-cuts-annual-revenue-forecast-to-exit-footwear-business-5074693",
       "summary": "",
-      "title_ko": "오늘 NVIDIA 주가가 상승하는 이유는 무엇인가요?",
+      "title_ko": "룰루레몬, 연간 매출 전망치 하향 조정 및 신발 사업 철수 계획",
       "summary_ko": ""
     },
     {
-      "title": "Nvidia investor sues board for damage caused by rehiring Huang",
-      "link": "https://www.investing.com/news/stock-market-news/nvidia-investor-sues-board-for-damage-caused-by-rehiring-huang-5071700",
+      "title": "U.S. stocks higher at close of trade; Dow Jones Industrial Average up 0.63%",
+      "link": "https://www.investing.com/news/stock-market-news/us-stocks-higher-at-close-of-trade-dow-jones-industrial-average-up-063-5074750",
       "summary": "",
-      "title_ko": "Nvidia 투자자, 황 회장 재고용으로 인한 손해를 이유로 이사회를 상대로 소송 제기",
+      "title_ko": "미국 주식, 장 마감 시 상승. 다우존스 산업평균지수 0.63% 상승",
+      "summary_ko": ""
+    },
+    {
+      "title": "AI-related surge in imports keeps US trade deficit under pressure",
+      "link": "https://www.investing.com/news/economic-indicators/us-trade-deficit-widens-in-october-as-imports-surge-to-record-high-5073739",
+      "summary": "",
+      "title_ko": "AI 관련 수입 급증으로 미국 무역수지 적자 압력 지속",
+      "summary_ko": ""
+    },
+    {
+      "title": "U.S. Trade Deficit Widens Beyond Expectations, Impacting USD Outlook",
+      "link": "https://www.investing.com/news/economic-indicators/us-trade-deficit-widens-beyond-expectations-impacting-usd-outlook-93CH-5073666",
+      "summary": "",
+      "title_ko": "미국 무역 적자, 예상치를 상회하며 확대되어 미 달러화 전망에 영향 미침",
       "summary_ko": ""
     },
     {
@@ -41,20 +55,6 @@
       "link": "https://www.investing.com/news/economic-indicators/uk-grocery-inflation-jumps-to-32-ahead-of-christmas-93CH-5072886",
       "summary": "",
       "title_ko": "영국 식료품 인플레이션, 크리스마스 앞두고 3.2%로 급등",
-      "summary_ko": ""
-    },
-    {
-      "title": "German factory output drops 2.8% in October, led by auto sector",
-      "link": "https://www.investing.com/news/economic-indicators/german-factory-output-drops-28-in-october-led-by-auto-sector-93CH-5072683",
-      "summary": "",
-      "title_ko": "독일 공장 생산량, 자동차 부문 주도로 10월 2.8% 감소",
-      "summary_ko": ""
-    },
-    {
-      "title": "UK retail sales rise just 0.6% in November as Black Friday fails to boost",
-      "link": "https://www.investing.com/news/economic-indicators/uk-retail-sales-rise-just-06-in-november-as-black-friday-fails-to-boost-93CH-5072666",
-      "summary": "",
-      "title_ko": "영국 소매 판매, 11월에 0.6% 증가에 그쳐... 블랙프라이데이 효과 미미",
       "summary_ko": ""
     }
   ]

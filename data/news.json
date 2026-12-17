@@ -1,32 +1,53 @@
 {
-  "updated_at_utc": "2026-12-17 15:39:29 UTC",
+  "updated_at_utc": "2026-12-17 20:21:44 UTC",
   "items": [
     {
-      "title": "Jefferies Names Top US Fashion Stock Picks for 2027",
-      "link": "https://www.investing.com/news/stock-market-news/jefferies-names-top-us-fashion-stock-picks-for-2027-5093050",
+      "title": "CarMax earnings analysis: questions answered and next catalysts",
+      "link": "https://www.investing.com/news/stock-market-news/carmax-earnings-analysis-questions-answered-and-next-catalysts-93CH-5093390",
       "summary": "",
-      "title_ko": "Jefferies, 2027년 미국 패션 주식 추천 종목 발표",
+      "title_ko": "CarMax 실적 분석: 질문에 대한 답변 및 향후 촉매제",
       "summary_ko": ""
     },
     {
-      "title": "Why is JPMorgan Chase stock climbing today?",
-      "link": "https://www.investing.com/news/stock-market-news/why-is-jpmorgan-chase-stock-climbing-today-93CH-5093041",
+      "title": "Accenture earnings analysis: questions answered and next catalysts",
+      "link": "https://www.investing.com/news/stock-market-news/accenture-earnings-analysis-questions-answered-and-next-catalysts-93CH-5093386",
       "summary": "",
-      "title_ko": "오늘 JP모건 체이스 주가가 상승하는 이유는 무엇인가요?",
+      "title_ko": "Accenture 실적 분석: 질문에 대한 답변 및 향후 촉매제",
       "summary_ko": ""
     },
     {
-      "title": "Why is Bloom Energy stock surging today?",
-      "link": "https://www.investing.com/news/stock-market-news/why-is-bloom-energy-stock-surging-today-93CH-5093040",
+      "title": "Meta plans enterprise version of Muse AI assistant in first half of 2027, The Information reports",
+      "link": "https://www.investing.com/news/stock-market-news/meta-plans-enterprise-version-of-muse-ai-assistant-in-first-half-of-2027-the-information-reports-5093381",
       "summary": "",
-      "title_ko": "오늘 Bloom Energy 주가가 급등한 이유는 무엇인가요?",
+      "title_ko": "The Information에 따르면, Meta는 2027년 상반기에 Muse AI 어시스턴트의 엔터프라이즈 버전을 계획하고 있다고 합니다.",
       "summary_ko": ""
     },
     {
-      "title": "Why is Cisco Systems stock rallying today?",
-      "link": "https://www.investing.com/news/stock-market-news/why-is-cisco-systems-stock-rallying-today-93CH-5093039",
+      "title": "Canadian yields surge as traders dump bonds and flock to stocks",
+      "link": "https://www.investing.com/news/stock-market-news/canadian-yields-surge-as-traders-dump-bonds-and-flock-to-stocks-5093375",
       "summary": "",
-      "title_ko": "오늘 시스코 시스템즈 주가가 상승하는 이유는 무엇인가요?",
+      "title_ko": "트레이더들이 채권을 매도하고 주식으로 몰리면서 캐나다 국채 수익률이 급등했습니다.",
+      "summary_ko": ""
+    },
+    {
+      "title": "Cyberattacks cloud decline in US weekly jobless claims back to more than 57-year lows",
+      "link": "https://www.investing.com/news/economic-indicators/us-weekly-jobless-claims-back-at-more-than-57year-lows-5093190",
+      "summary": "",
+      "title_ko": "미국 주간 실업수당 신청 건수가 57년 만에 최저 수준으로 감소한 가운데 사이버 공격이 발생했습니다.",
+      "summary_ko": ""
+    },
+    {
+      "title": "US pending home sales fall to record low in November",
+      "link": "https://www.investing.com/news/economic-indicators/us-pending-home-sales-fall-to-record-low-in-november-5093193",
+      "summary": "",
+      "title_ko": "미국 주택 매매 계약 건수, 11월에 사상 최저치로 하락",
+      "summary_ko": ""
+    },
+    {
+      "title": "Natural gas storage sees unexpected decline, impacting market dynamics",
+      "link": "https://www.investing.com/news/economic-indicators/natural-gas-storage-sees-unexpected-decline-impacting-market-dynamics-93CH-5093065",
+      "summary": "",
+      "title_ko": "천연가스 비축량이 예상치 못한 감소세를 보이며 시장 역학에 영향을 미침",
       "summary_ko": ""
     },
     {
@@ -34,27 +55,6 @@
       "link": "https://www.investing.com/news/economic-indicators/pending-home-sales-dip-missing-forecasts-and-previous-levels-93CH-5093008",
       "summary": "",
       "title_ko": "주택 매매 보류 건수 감소, 전망치 및 이전 수준에 미달",
-      "summary_ko": ""
-    },
-    {
-      "title": "US import prices unexpectedly rise in November",
-      "link": "https://www.investing.com/news/economic-indicators/us-import-prices-unexpectedly-rise-in-november-5092822",
-      "summary": "",
-      "title_ko": "11월 미국 수입물가 예상 외로 상승",
-      "summary_ko": ""
-    },
-    {
-      "title": "US single-family housing starts dive to 6-1/2-year low in November",
-      "link": "https://www.investing.com/news/economic-indicators/us-singlefamily-housing-starts-dive-to-612year-low-in-november-5092963",
-      "summary": "",
-      "title_ko": "미국 단독 주택 착공 건수, 11월에 6년 반 만에 최저치로 하락",
-      "summary_ko": ""
-    },
-    {
-      "title": "US weekly jobless claims lowest in more than 57 years",
-      "link": "https://www.investing.com/news/economic-indicators/us-weekly-jobless-claims-lowest-in-more-than-57-years-5092711",
-      "summary": "",
-      "title_ko": "미국 주간 실업수당 청구 건수, 57년 만에 최저치 기록",
       "summary_ko": ""
     }
   ]

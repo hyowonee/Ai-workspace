@@ -1,32 +1,39 @@
 {
-  "updated_at_utc": "2026-12-16 21:33:08 UTC",
+  "updated_at_utc": "2026-12-17 02:05:17 UTC",
   "items": [
     {
-      "title": "California police nab more than $200 million in stolen Nvidia chips",
-      "link": "https://www.investing.com/news/stock-market-news/california-police-nab-more-than-200-million-in-stolen-nvidia-chips-5090985",
+      "title": "TSMC confirms new $22.6 billion factory in Texas",
+      "link": "https://www.investing.com/news/stock-market-news/tsmc-confirms-new-226-billion-factory-in-texas-5091302",
       "summary": "",
-      "title_ko": "캘리포니아 경찰, 2억 달러가 넘는 도난당한 Nvidia 칩 압수",
+      "title_ko": "TSMC, 텍사스에 226억 달러 규모의 신규 공장 건설 확정",
       "summary_ko": ""
     },
     {
-      "title": "Exclusive-SpaceX developing in-house AI chip with Broadcom, sources say",
-      "link": "https://www.investing.com/news/stock-market-news/exclusivespacex-developing-inhouse-ai-chip-with-broadcom-sources-say-5090932",
+      "title": "Australia’s opposition plans to summon Woolworths executives over cyberattack",
+      "link": "https://www.investing.com/news/stock-market-news/australias-opposition-plans-to-summon-woolworths-executives-over-cyberattack-5091427",
       "summary": "",
-      "title_ko": "[단독] 소식통에 따르면 SpaceX가 Broadcom과 함께 자체 AI 칩을 개발하고 있다고 합니다.",
+      "title_ko": "호주 야당, 사이버 공격과 관련해 울워스 경영진 소환 계획",
       "summary_ko": ""
     },
     {
-      "title": "Why is MillerKnoll stock plunging today?",
-      "link": "https://www.investing.com/news/stock-market-news/why-is-millerknoll-stock-plunging-today-93CH-5091017",
+      "title": "Brazilian director’s death at 30 puts mpox outbreak in spotlight",
+      "link": "https://www.investing.com/news/stock-market-news/brazilian-directors-death-at-30-puts-mpox-outbreak-in-spotlight-5090909",
       "summary": "",
-      "title_ko": "오늘 MillerKnoll 주가가 폭락한 이유는 무엇인가요?",
+      "title_ko": "브라질 감독이 30세의 나이에 사망하면서 두창(Mpox) 유행이 주목받고 있습니다.",
       "summary_ko": ""
     },
     {
-      "title": "Russia stocks higher at close of trade; MOEX Russia Index up 0.69%",
-      "link": "https://www.investing.com/news/stock-market-news/russia-stocks-higher-at-close-of-trade-moex-russia-index-up-069-5090986",
+      "title": "Trump says Amazon, Microsoft will be allowed to sign White House Accord",
+      "link": "https://www.investing.com/news/stock-market-news/trump-says-amazon-microsoft-will-be-allowed-to-sign-white-house-accord-5091367",
       "summary": "",
-      "title_ko": "러시아 주식, 장 마감 시 상승; MOEX 러시아 지수 0.69% 상승",
+      "title_ko": "트럼프 대통령, 아마존과 마이크로소프트가 백악관 협정에 서명할 수 있도록 허용하겠다고 밝혀",
+      "summary_ko": ""
+    },
+    {
+      "title": "Australia jobs rise below forecasts in Nov; unemployment rate falls to 4.8%",
+      "link": "https://www.investing.com/news/economic-indicators/australia-jobs-rise-below-forecasts-in-nov-unemployment-rate-falls-to-48-5091383",
+      "summary": "",
+      "title_ko": "호주, 11월 고용 증가율이 예상치에 미치지 못함. 실업률은 4.8%로 하락",
       "summary_ko": ""
     },
     {
@@ -48,13 +55,6 @@
       "link": "https://www.investing.com/news/economic-indicators/crude-oil-inventories-drop-sharply-defying-forecasts-93CH-5090510",
       "summary": "",
       "title_ko": "예상과 달리 원유 재고가 급격히 감소",
-      "summary_ko": ""
-    },
-    {
-      "title": "Business Inventories Steady, Matching Forecasts and Previous Levels",
-      "link": "https://www.investing.com/news/economic-indicators/business-inventories-steady-matching-forecasts-and-previous-levels-93CH-5090440",
-      "summary": "",
-      "title_ko": "예측치 및 이전 수준과 일치하는 안정적인 기업 재고",
       "summary_ko": ""
     }
   ]

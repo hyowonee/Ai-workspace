@@ -1,39 +1,46 @@
 {
-  "updated_at_utc": "2026-12-19 05:36:40 UTC",
+  "updated_at_utc": "2026-12-19 11:38:00 UTC",
   "items": [
     {
-      "title": "Anthropic expands Claude safeguards on AI research",
-      "link": "https://www.investing.com/news/stock-market-news/anthropic-expands-claude-safeguards-to-block-pretraining-research-5096077",
+      "title": "Hansa Biopharma wins EMA validation for Full EU approval of Idefirix",
+      "link": "https://www.investing.com/news/stock-market-news/hansa-biopharma-wins-ema-validation-for-full-eu-approval-of-idefirix-93CH-5096448",
       "summary": "",
-      "title_ko": "Anthropic, AI 연구에 대한 Claude 안전 장치 확대",
+      "title_ko": "한사 바이오파마, Idefirix에 대한 EU 완전 승인에 필요한 EMA 검증 획득",
+      "summary_ko": ""
+    },
+    {
+      "title": "Balloons with cigarettes hit Ryanair plane at Kaunas airport",
+      "link": "https://www.investing.com/news/stock-market-news/balloons-with-cigarettes-hit-ryanair-plane-at-kaunas-airport-5096443",
+      "summary": "",
+      "title_ko": "담배가 든 풍선이 카우나스 공항에서 라이언에어 항공기에 부딪힘",
       "summary_ko": ""
     },
     {
       "title": "Once shunned, Chinese brands become prized tenants at Shanghai’s luxury malls",
       "link": "https://www.investing.com/news/stock-market-news/once-shunned-chinese-brands-become-prized-tenants-at-shanghais-luxury-malls-5096015",
       "summary": "",
-      "title_ko": "한때 외면받았던 중국 브랜드가 상하이의 명품 쇼핑몰에서 인기 있는 입점 브랜드가 되다",
+      "title_ko": "한때 외면받았던 중국 브랜드가 상하이 명품 쇼핑몰의 인기 입점 브랜드로 거듭나다",
       "summary_ko": ""
     },
     {
-      "title": "Rising Cybersecurity spending: How much does Indian IT benefit?",
-      "link": "https://www.investing.com/news/stock-market-news/rising-cybersecurity-spending-how-much-does-indian-it-benefit-5096091",
+      "title": "What is the revenue and earnings potential for Tesla from FSD EU adoption",
+      "link": "https://www.investing.com/news/stock-market-news/what-is-the-revenue-and-earnings-potential-for-tesla-from-fsd-eu-adoption-5096313",
       "summary": "",
-      "title_ko": "사이버 보안 지출 증가: 인도 IT 부문은 얼마나 혜택을 볼까요?",
+      "title_ko": "FSD EU 도입으로 인한 Tesla의 매출 및 수익 잠재력은 어느 정도인가요?",
       "summary_ko": ""
     },
     {
-      "title": "Vietnam’s Vietjet to take delivery of 14 new Airbus, Boeing aircraft over 2 weeks",
-      "link": "https://www.investing.com/news/stock-market-news/vietnams-vietjet-to-take-delivery-of-14-new-airbus-boeing-aircraft-over-2-weeks-5096029",
+      "title": "Young people fear AI is taking their jobs. Mounting evidence suggests they’re right",
+      "link": "https://www.investing.com/news/economic-indicators/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-right-5096285",
       "summary": "",
-      "title_ko": "베트남의 비엣젯, 2주 동안 에어버스, 보잉 항공기 14대 신규 도입 예정",
+      "title_ko": "젊은이들은 AI가 자신의 일자리를 빼앗을 것이라고 우려합니다. 점점 더 많은 증거가 그들의 우려가 옳다는 것을 시사합니다.",
       "summary_ko": ""
     },
     {
       "title": "Trump presses South Korea on trade gap, troop costs at summit",
       "link": "https://www.investing.com/news/economic-indicators/trump-threatens-to-pull-troops-from-south-korea-unless-seoul-pays-more-5095733",
       "summary": "",
-      "title_ko": "트럼프 대통령, 정상회담에서 한미 간 무역 불균형과 주한미군 비용 문제에 대해 한국에 압박 가해",
+      "title_ko": "트럼프 대통령, 정상회담에서 무역 적자와 주한미군 주둔 비용 문제에 대해 한국에 압박 가해",
       "summary_ko": ""
     },
     {
@@ -47,14 +54,7 @@
       "title": "Fed’s Williams says the AI boom will likely push interest rates higher",
       "link": "https://www.investing.com/news/economic-indicators/feds-williams-says-the-ai-boom-will-likely-push-interest-rates-higher-5095352",
       "summary": "",
-      "title_ko": "미 연준의 윌리엄스 총재, AI 붐으로 인해 금리가 상승할 가능성이 높다고 밝혀",
-      "summary_ko": ""
-    },
-    {
-      "title": "Libya faces import-financing squeeze after US suspends central bank transfers",
-      "link": "https://www.investing.com/news/economic-indicators/libya-faces-importfinancing-squeeze-after-us-suspends-central-bank-transfers-5095272",
-      "summary": "",
-      "title_ko": "미국이 리비아 중앙은행의 송금을 중단한 후 리비아는 수입 자금 조달에 어려움을 겪고 있다.",
+      "title_ko": "연준의 윌리엄스 총재, AI 붐으로 인해 금리가 상승할 가능성이 높다고 밝힘",
       "summary_ko": ""
     }
   ]

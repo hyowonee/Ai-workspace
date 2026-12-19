@@ -1,6 +1,20 @@
 {
-  "updated_at_utc": "2026-12-19 16:40:03 UTC",
+  "updated_at_utc": "2026-12-19 20:03:25 UTC",
   "items": [
+    {
+      "title": "Vietjet to take 14 new planes including first A330neo jets",
+      "link": "https://www.investing.com/news/stock-market-news/vietjet-to-take-14-new-planes-including-first-a330neo-jets-93CH-5096560",
+      "summary": "",
+      "title_ko": "비엣젯, A330neo 제트기 1대를 포함한 신규 항공기 14대 도입 예정",
+      "summary_ko": ""
+    },
+    {
+      "title": "Police arrest hundreds as anti-government protests erupt across France amid Christmas rush",
+      "link": "https://www.investing.com/news/stock-market-news/french-cities-ramp-updefences-on-concern-new-unrest-could-disrupt-christmas-shopping-5096454",
+      "summary": "",
+      "title_ko": "크리스마스 성수기를 맞아 프랑스 전역에서 반정부 시위가 발발하자 경찰이 수백 명을 체포했습니다.",
+      "summary_ko": ""
+    },
     {
       "title": "Iraq clears preliminary Chevron, Exxon oilfield deals tied to oil prices - report",
       "link": "https://www.investing.com/news/stock-market-news/iraq-clears-preliminary-chevron-exxon-oilfield-deals-tied-to-oil-prices--report-5096526",
@@ -9,38 +23,24 @@
       "summary_ko": ""
     },
     {
-      "title": "French cities ramp up defences on concern new unrest could disrupt Christmas shopping",
-      "link": "https://www.investing.com/news/stock-market-news/french-cities-ramp-updefences-on-concern-new-unrest-could-disrupt-christmas-shopping-5096454",
-      "summary": "",
-      "title_ko": "새로운 소요 사태가 크리스마스 쇼핑을 방해할 수 있다는 우려에 프랑스 각 도시가 방어 태세를 강화하고 있습니다.",
-      "summary_ko": ""
-    },
-    {
       "title": "Fire breaks out at Safran Aerospace plant in high-risk French industrial zone",
       "link": "https://www.investing.com/news/stock-market-news/fire-breaks-out-at-safran-aerospace-plant-in-highrisk-french-industrial-zone-5096510",
       "summary": "",
-      "title_ko": "프랑스 고위험 산업 단지에 위치한 사프란 항공우주 공장에서 화재 발생",
-      "summary_ko": ""
-    },
-    {
-      "title": "Chile regulator seeks 30-day halt at Anglo American copper mine",
-      "link": "https://www.investing.com/news/stock-market-news/chile-regulator-seeks-30day-halt-at-anglo-american-copper-mine-5096508",
-      "summary": "",
-      "title_ko": "칠레 규제 당국, 앵글로 아메리칸 구리 광산 30일간 가동 중단 요청",
+      "title_ko": "프랑스 고위험 산업 단지 내 사프란 항공우주 공장에서 화재 발생",
       "summary_ko": ""
     },
     {
       "title": "Young people fear AI is taking their jobs. Mounting evidence suggests they’re right",
       "link": "https://www.investing.com/news/economic-indicators/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-right-5096285",
       "summary": "",
-      "title_ko": "젊은이들은 AI가 자신의 일자리를 빼앗을 것이라고 우려합니다. 점점 더 많은 증거가 그들의 우려가 옳다는 것을 시사합니다.",
+      "title_ko": "젊은이들은 AI가 자신의 일자리를 빼앗을 것이라고 우려합니다. 점점 더 많은 증거가 그들이 옳다는 것을 시사합니다.",
       "summary_ko": ""
     },
     {
       "title": "Trump presses South Korea on trade gap, troop costs at summit",
       "link": "https://www.investing.com/news/economic-indicators/trump-threatens-to-pull-troops-from-south-korea-unless-seoul-pays-more-5095733",
       "summary": "",
-      "title_ko": "트럼프 대통령, 정상회담에서 무역 적자와 주한미군 비용 문제에 대해 한국에 압박 가해",
+      "title_ko": "트럼프 대통령, 정상회담에서 무역 적자와 주한미군 주둔 비용 문제에 대해 한국에 압박 가해",
       "summary_ko": ""
     },
     {
@@ -54,7 +54,7 @@
       "title": "Fed’s Williams says the AI boom will likely push interest rates higher",
       "link": "https://www.investing.com/news/economic-indicators/feds-williams-says-the-ai-boom-will-likely-push-interest-rates-higher-5095352",
       "summary": "",
-      "title_ko": "미 연준의 윌리엄스 총재, AI 붐으로 금리가 오를 가능성이 높다고 밝혀",
+      "title_ko": "연준의 윌리엄스 총재, AI 붐으로 금리 상승 가능성 언급",
       "summary_ko": ""
     }
   ]

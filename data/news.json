@@ -1,32 +1,32 @@
 {
-  "updated_at_utc": "2026-12-20 19:28:02 UTC",
+  "updated_at_utc": "2026-12-20 22:42:42 UTC",
   "items": [
+    {
+      "title": "SpaceX postpones Starship test flight over launchpad glitch",
+      "link": "https://www.investing.com/news/stock-market-news/spacex-postpones-starship-test-flight-over-launchpad-issue-5097251",
+      "summary": "",
+      "title_ko": "스페이스X, 발사대 결함으로 스타십 시험 비행 연기",
+      "summary_ko": ""
+    },
+    {
+      "title": "Russia stocks lower at close of trade; MOEX Russia Index unchanged",
+      "link": "https://www.investing.com/news/stock-market-news/russia-stocks-lower-at-close-of-trade-moex-russia-index-unchanged-5097254",
+      "summary": "",
+      "title_ko": "러시아 주식, 장 마감 시 하락. MOEX 러시아 지수는 변동 없음",
+      "summary_ko": ""
+    },
+    {
+      "title": "US Senate passes export-control legislation amid Nvidia concerns",
+      "link": "https://www.investing.com/news/stock-market-news/us-senate-passes-exportcontrol-legislation-amid-nvidia-concerns-5097233",
+      "summary": "",
+      "title_ko": "미 상원, 엔비디아 우려 속 수출 통제 법안 통과",
+      "summary_ko": ""
+    },
     {
       "title": "Alphabet pays $362 million in EU tax outside Ireland despite $100 billion in European sales",
       "link": "https://www.investing.com/news/stock-market-news/alphabet-pays-362-million-in-eu-tax-outside-ireland-despite-100-billion-in-european-sales-5097104",
       "summary": "",
       "title_ko": "Alphabet, 유럽 매출 1,000억 달러에도 불구하고 아일랜드 이외의 EU 국가에 3억 6,200만 달러의 세금 납부",
-      "summary_ko": ""
-    },
-    {
-      "title": "Nvidia to help develop research centre with Israel’s Sheba medical center",
-      "link": "https://www.investing.com/news/stock-market-news/nvidia-to-help-develop-research-centre-with-israels-sheba-medical-center-5097202",
-      "summary": "",
-      "title_ko": "Nvidia, 이스라엘의 Sheba 의료 센터와 함께 연구 센터 개발 지원",
-      "summary_ko": ""
-    },
-    {
-      "title": "Lula confirms Audo Faleiro as Brazil’s next foreign minister",
-      "link": "https://www.investing.com/news/stock-market-news/lula-confirms-audo-faleiro-as-brazils-next-foreign-minister-5097182",
-      "summary": "",
-      "title_ko": "룰라 대통령, 아우두 팔레이루를 브라질 차기 외무장관으로 확정",
-      "summary_ko": ""
-    },
-    {
-      "title": "US Senate rejects Trump’s FTC pick as departing Republicans join Democrats",
-      "link": "https://www.investing.com/news/stock-market-news/us-senate-defeats-mufarrige-to-serve-on-federal-trade-commission-5096893",
-      "summary": "",
-      "title_ko": "미 상원, 트럼프 대통령의 FTC 인선안 거부...공화당 일부 의원, 민주당과 손잡아",
       "summary_ko": ""
     },
     {
@@ -47,14 +47,14 @@
       "title": "US consumer sentiment improves in December, but inflation concerns remain",
       "link": "https://www.investing.com/news/economic-indicators/us-consumer-sentiment-improves-in-december-5095300",
       "summary": "",
-      "title_ko": "12월 미국 소비자 심리 개선, 하지만 인플레이션 우려는 여전",
+      "title_ko": "12월 미국 소비자 심리가 개선되었지만 인플레이션 우려는 여전",
       "summary_ko": ""
     },
     {
       "title": "Fed’s Williams says the AI boom will likely push interest rates higher",
       "link": "https://www.investing.com/news/economic-indicators/feds-williams-says-the-ai-boom-will-likely-push-interest-rates-higher-5095352",
       "summary": "",
-      "title_ko": "연준의 윌리엄스 총재, AI 붐으로 금리가 오를 가능성이 높다고 밝혀",
+      "title_ko": "미 연준의 윌리엄스 총재, AI 붐이 금리 상승을 유발할 가능성이 높다고 밝혀",
       "summary_ko": ""
     }
   ]

@@ -1,32 +1,39 @@
 {
-  "updated_at_utc": "2026-12-21 08:32:21 UTC",
+  "updated_at_utc": "2026-12-21 18:41:44 UTC",
   "items": [
     {
-      "title": "Camurus stock falls after FDA rejects acromegaly drug over manufacturing issues",
-      "link": "https://www.investing.com/news/stock-market-news/camurus-stock-falls-after-fda-rejects-acromegaly-drug-over-manufacturing-issues-5097621",
+      "title": "Boeing says GE engine fix is critical for 777X approval as testing hits 75%",
+      "link": "https://www.investing.com/news/stock-market-news/boeing-says-ge-engine-fix-is-critical-for-777x-approval-as-testing-hits-75-5098713",
       "summary": "",
-      "title_ko": "FDA가 제조 문제로 인해 말단 비대증 치료제를 거부하자 Camurus 주가 하락",
+      "title_ko": "보잉, GE 엔진 수리가 777X 승인에 매우 중요하다고 밝혀. 테스트 진행률 75% 달성",
       "summary_ko": ""
     },
     {
-      "title": "Roche to invest €200M in Germany after policy reversal - report",
-      "link": "https://www.investing.com/news/stock-market-news/roche-to-invest-200m-in-germany-after-policy-reversal--report-93CH-5097618",
+      "title": "Gap layoffs, store closures to affect at least 215 jobs, filings show",
+      "link": "https://www.investing.com/news/stock-market-news/gap-layoffs-store-closures-to-affect-at-least-215-jobs-filings-show-5098710",
       "summary": "",
-      "title_ko": "로슈, 정책 전환 후 독일 내 2억 유로 투자 - 보도",
+      "title_ko": "갭(Gap)의 정리 해고, 매장 폐쇄로 인해 최소 215명의 일자리가 사라질 것으로 나타남",
       "summary_ko": ""
     },
     {
-      "title": "Altria, Japan Tobacco submit sweetened $38 billion bid for Imperial Brands",
-      "link": "https://www.investing.com/news/stock-market-news/altria-japan-tobacco-submit-fourth-sweetened-bid-for-uks-imperial-brands-5097561",
+      "title": "TSX rises despite gold slump as investors await U.S. inflation data",
+      "link": "https://www.investing.com/news/stock-market-news/tsx-futures-advance-amid-base-metals-strength-us-inflation-data-awaited-5098383",
       "summary": "",
-      "title_ko": "알트리아, 재팬 토바코가 임페리얼 브랜즈에 대해 380억 달러의 인상된 인수 제안을 제출하다",
+      "title_ko": "투자자들이 미국 인플레이션 데이터를 기다리는 가운데 금값 하락에도 불구하고 TSX 상승",
       "summary_ko": ""
     },
     {
-      "title": "FTSE 100 today: Stocks dip as investors weigh U.S. chip export curbs",
-      "link": "https://www.investing.com/news/stock-market-news/ftse-100-today-stocks-dip-as-investors-weigh-us-chip-export-curbs-5097615",
+      "title": "Anglo American halts discharges from Los Bronces mine into Chile’s San Francisco estuary",
+      "link": "https://www.investing.com/news/stock-market-news/anglo-american-halts-discharges-from-los-bronces-mine-into-chiles-san-francisco-estuary-5098599",
       "summary": "",
-      "title_ko": "오늘의 FTSE 100: 투자자들이 미국 반도체 수출 제한 조치를 저울질하면서 주가가 하락",
+      "title_ko": "앵글로 아메리칸, 칠레 산프란시스코 하구로의 로스 브론세스 광산 폐수 배출 중단",
+      "summary_ko": ""
+    },
+    {
+      "title": "Carney faces climate backlash as he tries to protect Canada’s economy",
+      "link": "https://www.investing.com/news/economic-indicators/carney-faces-climate-backlash-as-he-tries-to-protect-canadas-economy-5097788",
+      "summary": "",
+      "title_ko": "카니 총재, 캐나다 경제 보호를 위한 노력 속에서 기후 관련 반발에 직면",
       "summary_ko": ""
     },
     {
@@ -37,17 +44,17 @@
       "summary_ko": ""
     },
     {
-      "title": "Singapore’s labour market grew in Q3 as retrenchments edged up",
-      "link": "https://www.investing.com/news/economic-indicators/singapores-labour-market-grew-in-q3-as-retrenchments-edged-up-93CH-5097507",
+      "title": "ECB’s Santos Pereira says inflation’s second-round effects are contained",
+      "link": "https://www.investing.com/news/economic-indicators/ecbs-santos-pereira-says-inflations-secondround-effects-are-contained-5098081",
       "summary": "",
-      "title_ko": "싱가포르 노동 시장, 3분기 성장세... 구조조정은 소폭 증가",
+      "title_ko": "유럽중앙은행(ECB)의 산토스 페레이라 이사, 인플레이션의 2차 파급 효과가 통제되고 있다고 밝혀",
       "summary_ko": ""
     },
     {
-      "title": "China keeps loan prime rates unchanged for 19th straight month in Dec",
-      "link": "https://www.investing.com/news/economic-indicators/china-keeps-loan-prime-rates-unchanged-for-19th-straight-month-in-dec-5097394",
+      "title": "Italy’s economy nearly stagnant amid inflation and rate pressures",
+      "link": "https://www.investing.com/news/economic-indicators/italys-economy-nearly-stagnant-amid-inflation-and-rate-pressures-93CH-5098073",
       "summary": "",
-      "title_ko": "중국, 12월 대출우대금리 19개월 연속 동결",
+      "title_ko": "인플레이션과 금리 압박 속에서 거의 정체 상태에 있는 이탈리아 경제",
       "summary_ko": ""
     }
   ]

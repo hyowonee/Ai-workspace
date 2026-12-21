@@ -1,18 +1,18 @@
 {
-  "updated_at_utc": "2026-12-20 22:42:42 UTC",
+  "updated_at_utc": "2026-12-21 01:52:33 UTC",
   "items": [
     {
-      "title": "SpaceX postpones Starship test flight over launchpad glitch",
-      "link": "https://www.investing.com/news/stock-market-news/spacex-postpones-starship-test-flight-over-launchpad-issue-5097251",
+      "title": "Brad Jacobs, CKX Lands near $1.5 bln fundraising deal, Bloomberg reports",
+      "link": "https://www.investing.com/news/stock-market-news/brad-jacobs-ckx-lands-near-15-bln-fundraising-deal-bloomberg-reports-5097396",
       "summary": "",
-      "title_ko": "스페이스X, 발사대 결함으로 스타십 시험 비행 연기",
+      "title_ko": "블룸버그 보도에 따르면, 브래드 제이콥스(Brad Jacobs)의 CKX가 약 15억 달러 규모의 자금 조달 거래를 성사시킬 전망이라고 합니다.",
       "summary_ko": ""
     },
     {
-      "title": "Russia stocks lower at close of trade; MOEX Russia Index unchanged",
-      "link": "https://www.investing.com/news/stock-market-news/russia-stocks-lower-at-close-of-trade-moex-russia-index-unchanged-5097254",
+      "title": "SpaceX delays Starship test flight after propellant leak, targets Monday launch",
+      "link": "https://www.investing.com/news/stock-market-news/spacex-delays-starship-test-flight-after-propellant-leak-targets-monday-launch-5097395",
       "summary": "",
-      "title_ko": "러시아 주식, 장 마감 시 하락. MOEX 러시아 지수는 변동 없음",
+      "title_ko": "스페이스X, 추진제 누출로 스타십 시험 비행 연기, 월요일 발사 목표",
       "summary_ko": ""
     },
     {
@@ -23,17 +23,24 @@
       "summary_ko": ""
     },
     {
-      "title": "Alphabet pays $362 million in EU tax outside Ireland despite $100 billion in European sales",
-      "link": "https://www.investing.com/news/stock-market-news/alphabet-pays-362-million-in-eu-tax-outside-ireland-despite-100-billion-in-european-sales-5097104",
+      "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
+      "link": "https://www.investing.com/news/stock-market-news/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-5097363",
       "summary": "",
-      "title_ko": "Alphabet, 유럽 매출 1,000억 달러에도 불구하고 아일랜드 이외의 EU 국가에 3억 6,200만 달러의 세금 납부",
+      "title_ko": "AI 에이전트가 자체 목표를 추구하기 시작하자 OpenAI가 AI 실험을 중단하다",
+      "summary_ko": ""
+    },
+    {
+      "title": "China keeps loan prime rates unchanged for 19th straight month in Dec",
+      "link": "https://www.investing.com/news/economic-indicators/china-keeps-loan-prime-rates-unchanged-for-19th-straight-month-in-dec-5097394",
+      "summary": "",
+      "title_ko": "중국, 12월에도 19개월 연속 대출우대금리(LPR) 동결",
       "summary_ko": ""
     },
     {
       "title": "Young people fear AI is taking their jobs. Mounting evidence suggests they’re right",
       "link": "https://www.investing.com/news/economic-indicators/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-right-5096285",
       "summary": "",
-      "title_ko": "젊은이들은 AI가 자신의 일자리를 빼앗을 것이라고 우려합니다. 점점 더 많은 증거가 그들이 옳다는 것을 시사합니다.",
+      "title_ko": "젊은이들은 AI가 자신의 일자리를 빼앗을 것이라고 우려합니다. 점점 더 많은 증거가 그들의 우려가 옳다는 것을 시사합니다.",
       "summary_ko": ""
     },
     {
@@ -47,14 +54,7 @@
       "title": "US consumer sentiment improves in December, but inflation concerns remain",
       "link": "https://www.investing.com/news/economic-indicators/us-consumer-sentiment-improves-in-december-5095300",
       "summary": "",
-      "title_ko": "12월 미국 소비자 심리가 개선되었지만 인플레이션 우려는 여전",
-      "summary_ko": ""
-    },
-    {
-      "title": "Fed’s Williams says the AI boom will likely push interest rates higher",
-      "link": "https://www.investing.com/news/economic-indicators/feds-williams-says-the-ai-boom-will-likely-push-interest-rates-higher-5095352",
-      "summary": "",
-      "title_ko": "미 연준의 윌리엄스 총재, AI 붐이 금리 상승을 유발할 가능성이 높다고 밝혀",
+      "title_ko": "12월 미국 소비자 심리 개선, 하지만 인플레이션 우려는 여전",
       "summary_ko": ""
     }
   ]

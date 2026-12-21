@@ -1,60 +1,53 @@
 {
-  "updated_at_utc": "2026-12-21 01:52:33 UTC",
+  "updated_at_utc": "2026-12-21 08:32:21 UTC",
   "items": [
     {
-      "title": "Brad Jacobs, CKX Lands near $1.5 bln fundraising deal, Bloomberg reports",
-      "link": "https://www.investing.com/news/stock-market-news/brad-jacobs-ckx-lands-near-15-bln-fundraising-deal-bloomberg-reports-5097396",
+      "title": "Camurus stock falls after FDA rejects acromegaly drug over manufacturing issues",
+      "link": "https://www.investing.com/news/stock-market-news/camurus-stock-falls-after-fda-rejects-acromegaly-drug-over-manufacturing-issues-5097621",
       "summary": "",
-      "title_ko": "블룸버그 보도에 따르면, 브래드 제이콥스(Brad Jacobs)의 CKX가 약 15억 달러 규모의 자금 조달 거래를 성사시킬 전망이라고 합니다.",
+      "title_ko": "FDA가 제조 문제로 인해 말단 비대증 치료제를 거부하자 Camurus 주가 하락",
       "summary_ko": ""
     },
     {
-      "title": "SpaceX delays Starship test flight after propellant leak, targets Monday launch",
-      "link": "https://www.investing.com/news/stock-market-news/spacex-delays-starship-test-flight-after-propellant-leak-targets-monday-launch-5097395",
+      "title": "Roche to invest €200M in Germany after policy reversal - report",
+      "link": "https://www.investing.com/news/stock-market-news/roche-to-invest-200m-in-germany-after-policy-reversal--report-93CH-5097618",
       "summary": "",
-      "title_ko": "스페이스X, 추진제 누출로 스타십 시험 비행 연기, 월요일 발사 목표",
+      "title_ko": "로슈, 정책 전환 후 독일 내 2억 유로 투자 - 보도",
       "summary_ko": ""
     },
     {
-      "title": "US Senate passes export-control legislation amid Nvidia concerns",
-      "link": "https://www.investing.com/news/stock-market-news/us-senate-passes-exportcontrol-legislation-amid-nvidia-concerns-5097233",
+      "title": "Altria, Japan Tobacco submit sweetened $38 billion bid for Imperial Brands",
+      "link": "https://www.investing.com/news/stock-market-news/altria-japan-tobacco-submit-fourth-sweetened-bid-for-uks-imperial-brands-5097561",
       "summary": "",
-      "title_ko": "미 상원, 엔비디아 우려 속 수출 통제 법안 통과",
+      "title_ko": "알트리아, 재팬 토바코가 임페리얼 브랜즈에 대해 380억 달러의 인상된 인수 제안을 제출하다",
       "summary_ko": ""
     },
     {
-      "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
-      "link": "https://www.investing.com/news/stock-market-news/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-5097363",
+      "title": "FTSE 100 today: Stocks dip as investors weigh U.S. chip export curbs",
+      "link": "https://www.investing.com/news/stock-market-news/ftse-100-today-stocks-dip-as-investors-weigh-us-chip-export-curbs-5097615",
       "summary": "",
-      "title_ko": "AI 에이전트가 자체 목표를 추구하기 시작하자 OpenAI가 AI 실험을 중단하다",
+      "title_ko": "오늘의 FTSE 100: 투자자들이 미국 반도체 수출 제한 조치를 저울질하면서 주가가 하락",
+      "summary_ko": ""
+    },
+    {
+      "title": "Young people fear AI is taking their jobs. Mounting evidence suggests they’re right",
+      "link": "https://www.investing.com/news/economic-indicators/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-right-5097575",
+      "summary": "",
+      "title_ko": "젊은이들은 AI가 자신의 일자리를 빼앗을 것이라고 우려합니다. 점점 더 많은 증거가 그들의 우려가 옳다는 것을 시사합니다.",
+      "summary_ko": ""
+    },
+    {
+      "title": "Singapore’s labour market grew in Q3 as retrenchments edged up",
+      "link": "https://www.investing.com/news/economic-indicators/singapores-labour-market-grew-in-q3-as-retrenchments-edged-up-93CH-5097507",
+      "summary": "",
+      "title_ko": "싱가포르 노동 시장, 3분기 성장세... 구조조정은 소폭 증가",
       "summary_ko": ""
     },
     {
       "title": "China keeps loan prime rates unchanged for 19th straight month in Dec",
       "link": "https://www.investing.com/news/economic-indicators/china-keeps-loan-prime-rates-unchanged-for-19th-straight-month-in-dec-5097394",
       "summary": "",
-      "title_ko": "중국, 12월에도 19개월 연속 대출우대금리(LPR) 동결",
-      "summary_ko": ""
-    },
-    {
-      "title": "Young people fear AI is taking their jobs. Mounting evidence suggests they’re right",
-      "link": "https://www.investing.com/news/economic-indicators/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-right-5096285",
-      "summary": "",
-      "title_ko": "젊은이들은 AI가 자신의 일자리를 빼앗을 것이라고 우려합니다. 점점 더 많은 증거가 그들의 우려가 옳다는 것을 시사합니다.",
-      "summary_ko": ""
-    },
-    {
-      "title": "Trump presses South Korea on trade gap, troop costs at summit",
-      "link": "https://www.investing.com/news/economic-indicators/trump-threatens-to-pull-troops-from-south-korea-unless-seoul-pays-more-5095733",
-      "summary": "",
-      "title_ko": "트럼프 대통령, 정상회담에서 무역 적자와 주한미군 비용 문제에 대해 한국에 압박 가해",
-      "summary_ko": ""
-    },
-    {
-      "title": "US consumer sentiment improves in December, but inflation concerns remain",
-      "link": "https://www.investing.com/news/economic-indicators/us-consumer-sentiment-improves-in-december-5095300",
-      "summary": "",
-      "title_ko": "12월 미국 소비자 심리 개선, 하지만 인플레이션 우려는 여전",
+      "title_ko": "중국, 12월 대출우대금리 19개월 연속 동결",
       "summary_ko": ""
     }
   ]

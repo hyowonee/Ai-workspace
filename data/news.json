@@ -1,32 +1,46 @@
 {
-  "updated_at_utc": "2026-12-22 01:12:17 UTC",
+  "updated_at_utc": "2026-12-22 07:48:31 UTC",
   "items": [
     {
-      "title": "FTC sues Roblox, CEO over child safety and privacy",
-      "link": "https://www.investing.com/news/stock-market-news/ftc-suing-roblox-for-misleading-parents-on-child-safety-5098903",
+      "title": "Analysis-Malaysia’s safe-bet status under threat from political strains, US chip curbs",
+      "link": "https://www.investing.com/news/stock-market-news/analysismalaysias-safebet-status-under-threat-from-political-strains-us-chip-curbs-5099600",
       "summary": "",
-      "title_ko": "미 연방거래위원회(FTC), 아동 안전 및 개인정보 보호 문제로 Roblox와 CEO를 고소",
+      "title_ko": "분석 - 정치적 긴장과 미국의 반도체 규제로 인해 위협받는 말레이시아의 안전한 투자처 지위",
       "summary_ko": ""
     },
     {
-      "title": "Crypto exchange Binance reports $3 billion profit in 2025",
-      "link": "https://www.investing.com/news/stock-market-news/crypto-exchange-binance-reports-3-billion-profit-in-2025-5099233",
+      "title": "JP Morgan picks seven European internet stocks for 2027",
+      "link": "https://www.investing.com/news/stock-market-news/jp-morgan-picks-seven-european-internet-stocks-for-2027-5099601",
       "summary": "",
-      "title_ko": "암호화폐 거래소 바이낸스, 2025년 30억 달러의 이익을 보고함",
+      "title_ko": "JP 모건, 2027년 유럽 인터넷 주식 7종목 선정",
       "summary_ko": ""
     },
     {
-      "title": "US approves possible sale of 16 Black Hawk helicopters to Canada for $1.3 billion",
-      "link": "https://www.investing.com/news/stock-market-news/us-approves-possible-sale-of-16-black-hawk-helicopters-to-canada-for-13-billion-5099218",
+      "title": "Nasdaq futures fall as U.S. chip export curbs cloud year-end rally",
+      "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-steady-after-wall-st-rises-for-4th-consecutive-session-5099206",
       "summary": "",
-      "title_ko": "미국, 캐나다에 블랙호크 헬리콥터 16대 13억 달러 규모 판매 승인",
+      "title_ko": "미국 반도체 수출 규제로 연말 랠리가 불투명해지면서 나스닥 선물 하락",
       "summary_ko": ""
     },
     {
-      "title": "Microsoft’s Nadella warns AI is making cyberattacks easier, urges cheaper defences",
-      "link": "https://www.investing.com/news/stock-market-news/microsofts-nadella-warns-ai-is-making-cyberattacks-easier-urges-cheaper-defences-5097482",
+      "title": "Exclusive-Intel wins major China AI chip commitments as Nvidia falters",
+      "link": "https://www.investing.com/news/stock-market-news/exclusiveintel-wins-major-china-ai-chip-commitments-as-nvidia-falters-5099561",
       "summary": "",
-      "title_ko": "마이크로소프트의 나델라 CEO, AI가 사이버 공격을 더 쉽게 만들고 있다며 저렴한 방어 수단을 촉구",
+      "title_ko": "[단독] 인텔, 엔비디아의 주춤 속에서 중국 AI 칩 대규모 계약 수주",
+      "summary_ko": ""
+    },
+    {
+      "title": "Sweden retail sales flat in November, up 4.7% year-on-year",
+      "link": "https://www.investing.com/news/economic-indicators/sweden-retail-sales-flat-in-november-up-47-yearonyear-93CH-5099582",
+      "summary": "",
+      "title_ko": "스웨덴 소매 판매, 11월 전월 대비 보합세, 전년 동기 대비 4.7% 증가",
+      "summary_ko": ""
+    },
+    {
+      "title": "China summons chipmakers over threat from new US export controls, FT reports",
+      "link": "https://www.investing.com/news/economic-indicators/china-summons-chipmakers-over-threat-from-new-us-export-controls-ft-reports-5099513",
+      "summary": "",
+      "title_ko": "파이낸셜타임스, 중국 정부가 새로운 미국 수출 통제 조치로 인한 위협에 대해 반도체 제조업체들을 소환했다고 보도",
       "summary_ko": ""
     },
     {
@@ -40,21 +54,7 @@
       "title": "Young people fear AI is taking their jobs. Mounting evidence suggests they’re right",
       "link": "https://www.investing.com/news/economic-indicators/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-right-5097575",
       "summary": "",
-      "title_ko": "젊은이들은 AI가 자신의 일자리를 빼앗을까 봐 두려워합니다. 점점 더 많은 증거가 그들의 우려가 옳다는 것을 시사합니다.",
-      "summary_ko": ""
-    },
-    {
-      "title": "ECB’s Santos Pereira says inflation’s second-round effects are contained",
-      "link": "https://www.investing.com/news/economic-indicators/ecbs-santos-pereira-says-inflations-secondround-effects-are-contained-5098081",
-      "summary": "",
-      "title_ko": "유럽중앙은행(ECB)의 산토스 페레이라 이사, 인플레이션의 2차 파급 효과가 통제되고 있다고 밝혀",
-      "summary_ko": ""
-    },
-    {
-      "title": "Italy’s economy nearly stagnant amid inflation and rate pressures",
-      "link": "https://www.investing.com/news/economic-indicators/italys-economy-nearly-stagnant-amid-inflation-and-rate-pressures-93CH-5098073",
-      "summary": "",
-      "title_ko": "인플레이션과 금리 압박 속에서 거의 정체된 이탈리아 경제",
+      "title_ko": "젊은이들은 AI가 자신의 일자리를 빼앗을 것이라고 우려합니다. 점점 더 많은 증거가 그들의 우려가 옳다는 것을 시사합니다.",
       "summary_ko": ""
     }
   ]

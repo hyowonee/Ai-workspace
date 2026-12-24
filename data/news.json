@@ -1,6 +1,13 @@
 {
-  "updated_at_utc": "2026-12-23 21:10:06 UTC",
+  "updated_at_utc": "2026-12-24 01:42:33 UTC",
   "items": [
+    {
+      "title": "U.S. stock futures steady after Wall St gains on trade truce extension",
+      "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-steady-after-wall-st-gains-on-trade-truce-extension-5103528",
+      "summary": "",
+      "title_ko": "미국 주식 선물, 무역 휴전 연장으로 월스트리트 상승 후 안정세",
+      "summary_ko": ""
+    },
     {
       "title": "UN appoints senior insider as caretaker chief after deadlock",
       "link": "https://www.investing.com/news/stock-market-news/un-appoints-senior-insider-for-temporary-caretaker-after-deadlock-5102838",
@@ -9,24 +16,17 @@
       "summary_ko": ""
     },
     {
-      "title": "Firefly Aerospace vs. Rocket Lab: valuation gap and relative-value case",
-      "link": "https://www.investing.com/news/stock-market-news/firefly-aerospace-vs-rocket-lab-valuation-gap-and-relativevalue-case-93CH-5102844",
+      "title": "Nissan shares surge most in 2 years on reports of Toyota tie-up talks",
+      "link": "https://www.investing.com/news/stock-market-news/nissan-shares-surge-most-in-2-years-on-reports-of-toyota-tieup-talks-5103491",
       "summary": "",
-      "title_ko": "Firefly Aerospace vs. Rocket Lab: 가치 평가 차이 및 상대 가치 사례",
+      "title_ko": "도요타와의 제휴 협상 보도에 힘입어 닛산 주가가 2년 만에 가장 큰 폭으로 상승",
       "summary_ko": ""
     },
     {
-      "title": "ENPH vs SEDG pairs trade: fundamentals and spread analysis",
-      "link": "https://www.investing.com/news/stock-market-news/enph-vs-sedg-pairs-trade-fundamentals-and-spread-analysis-93CH-5102843",
+      "title": "SK Hynix says it will invest $10 billion in AI, semiconductors",
+      "link": "https://www.investing.com/news/stock-market-news/sk-hynix-says-it-will-invest-10-billion-in-ai-semiconductors-5103252",
       "summary": "",
-      "title_ko": "ENPH vs SEDG 페어 트레이드: 펀더멘털 및 스프레드 분석",
-      "summary_ko": ""
-    },
-    {
-      "title": "Exclusive-Sports streamer DAZN explores sale, other options, sources say",
-      "link": "https://www.investing.com/news/stock-market-news/exclusivesports-streamer-dazn-explores-sale-other-options-sources-say-5102734",
-      "summary": "",
-      "title_ko": "독점 스포츠 스트리밍 서비스 DAZN, 매각 등 기타 옵션 검토 중(소식통 전언)",
+      "title_ko": "SK하이닉스, AI·반도체에 100억 달러 투자 계획 발표",
       "summary_ko": ""
     },
     {
@@ -47,14 +47,14 @@
       "title": "Global investors grow more bullish on China, fret tech disruptions, Teneo survey shows",
       "link": "https://www.investing.com/news/economic-indicators/global-investors-grow-more-bullish-on-china-fret-tech-disruptions-teneo-survey-shows-5101966",
       "summary": "",
-      "title_ko": "테네오 설문조사 결과, 글로벌 투자자들의 중국에 대한 낙관론이 커지고 있으며 기술적 혼란에 대한 우려가 커지고 있는 것으로 나타남",
+      "title_ko": "테네오 설문조사 결과, 글로벌 투자자들이 중국에 대해 더욱 낙관적이며 기술적 혼란을 우려하는 것으로 나타남",
       "summary_ko": ""
     },
     {
       "title": "US new home sales drop to more than four-year low in November",
       "link": "https://www.investing.com/news/economic-indicators/us-new-home-sales-drop-to-more-than-fouryear-low-in-november-5102594",
       "summary": "",
-      "title_ko": "미국 신규 주택 판매, 11월에 4년여 만에 최저치로 하락",
+      "title_ko": "11월 미국 신규 주택 판매, 4년여 만에 최저치로 하락",
       "summary_ko": ""
     }
   ]

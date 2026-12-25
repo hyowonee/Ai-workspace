@@ -1,32 +1,32 @@
 {
-  "updated_at_utc": "2026-12-25 16:18:27 UTC",
+  "updated_at_utc": "2026-12-25 21:27:10 UTC",
   "items": [
-    {
-      "title": "Israel stocks lower at close of trade; TA 35 down 0.82%",
-      "link": "https://www.investing.com/news/stock-market-news/israel-stocks-lower-at-close-of-trade-ta-35-down-082-5104103",
-      "summary": "",
-      "title_ko": "이스라엘 주식, 장 마감 시 하락. TA 35 지수 0.82% 하락",
-      "summary_ko": ""
-    },
-    {
-      "title": "Turkey stocks lower at close of trade; BIST 100 down 0.19%",
-      "link": "https://www.investing.com/news/stock-market-news/turkey-stocks-lower-at-close-of-trade-bist-100-down-019-5104101",
-      "summary": "",
-      "title_ko": "터키 증시, 장 마감 시 하락. BIST 100 지수 0.19% 하락",
-      "summary_ko": ""
-    },
-    {
-      "title": "Morocco stocks higher at close of trade; Moroccan All Shares up 0.35%",
-      "link": "https://www.investing.com/news/stock-market-news/morocco-stocks-higher-at-close-of-trade-moroccan-all-shares-up-035-5104099",
-      "summary": "",
-      "title_ko": "모로코 주식, 장 마감 시 상승. 모로코 전체 주식 0.35% 상승",
-      "summary_ko": ""
-    },
     {
       "title": "Trump to sign bill restricting China’s access to AI chips; Beijing threatens retaliation",
       "link": "https://www.investing.com/news/stock-market-news/trump-to-sign-chip-export-controls-into-law-soon-nbc-news-reports-5103996",
       "summary": "",
       "title_ko": "트럼프 대통령, 중국의 AI 칩 접근 제한 법안에 서명 예정. 베이징, 보복 조치 경고",
+      "summary_ko": ""
+    },
+    {
+      "title": "Goods trade balance and retail inventories among key data due Monday",
+      "link": "https://www.investing.com/news/stock-market-news/goods-trade-balance-and-retail-inventories-among-key-data-due-monday-93CH-5104111",
+      "summary": "",
+      "title_ko": "월요일에 발표 예정인 주요 지표 중 상품 무역 수지 및 소매 재고",
+      "summary_ko": ""
+    },
+    {
+      "title": "Hackers stole payment data in cyber incident at Italy’s Nexi, company blog says",
+      "link": "https://www.investing.com/news/stock-market-news/hackers-stole-payment-data-in-cyber-incident-at-italys-nexi-company-blog-says-5104107",
+      "summary": "",
+      "title_ko": "이탈리아 넥시(Nexi)의 사이버 사고로 해커들이 결제 데이터를 도난당했다고 회사 블로그에 게시됨",
+      "summary_ko": ""
+    },
+    {
+      "title": "Israel stocks lower at close of trade; TA 35 down 0.82%",
+      "link": "https://www.investing.com/news/stock-market-news/israel-stocks-lower-at-close-of-trade-ta-35-down-082-5104103",
+      "summary": "",
+      "title_ko": "이스라엘 주식, 장 마감 시 하락. TA 35 지수 0.82% 하락",
       "summary_ko": ""
     },
     {

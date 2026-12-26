@@ -1,60 +1,60 @@
 {
-  "updated_at_utc": "2026-12-26 19:34:46 UTC",
+  "updated_at_utc": "2026-12-26 23:26:07 UTC",
   "items": [
+    {
+      "title": "Coinbase says hackers exploited bug to steal corporate cash",
+      "link": "https://www.investing.com/news/stock-market-news/coinbase-says-hackers-exploited-bug-to-steal-corporate-cash-5104169",
+      "summary": "",
+      "title_ko": "코인베이스, 해커들이 버그를 악용해 회사 자금을 도난했다고 밝혀",
+      "summary_ko": ""
+    },
+    {
+      "title": "Russia stocks lower at close of trade; MOEX Russia Index unchanged",
+      "link": "https://www.investing.com/news/stock-market-news/russia-stocks-lower-at-close-of-trade-moex-russia-index-unchanged-5104167",
+      "summary": "",
+      "title_ko": "러시아 주식, 장 마감 시 하락. MOEX 러시아 지수는 변동 없음",
+      "summary_ko": ""
+    },
+    {
+      "title": "China’s lab-grown diamond boom, fading demand squeeze global industry",
+      "link": "https://www.investing.com/news/stock-market-news/chinas-labgrown-diamond-boom-fading-demand-squeeze-global-industry-5104127",
+      "summary": "",
+      "title_ko": "중국의 랩그로운 다이아몬드 붐, 수요 감소로 인한 글로벌 산업 위기",
+      "summary_ko": ""
+    },
     {
       "title": "Canada’s Rogers Communications says cyber incident hit some internet, TV customers",
       "link": "https://www.investing.com/news/stock-market-news/canadas-rogers-communications-says-cyber-incident-hit-some-internet-tv-customers-5104164",
       "summary": "",
-      "title_ko": "",
-      "summary_ko": ""
-    },
-    {
-      "title": "Renault warns Alpine A390 owners to stop driving over faulty rear-motor inverter",
-      "link": "https://www.investing.com/news/stock-market-news/renault-warns-alpine-a390-owners-to-stop-driving-over-faulty-rearmotor-inverter-5104155",
-      "summary": "",
-      "title_ko": "",
-      "summary_ko": ""
-    },
-    {
-      "title": "KPMG approves funding package for Australian business amid audit scandal",
-      "link": "https://www.investing.com/news/stock-market-news/kpmg-approves-funding-package-for-australian-business-amid-audit-scandal-5104150",
-      "summary": "",
-      "title_ko": "",
-      "summary_ko": ""
-    },
-    {
-      "title": "Italy’s Nexi says card data relating to 42,000 transactions affected in hack",
-      "link": "https://www.investing.com/news/stock-market-news/hackers-stole-payment-data-in-cyber-incident-at-italys-nexi-company-blog-says-5104107",
-      "summary": "",
-      "title_ko": "",
+      "title_ko": "캐나다의 로저스 커뮤니케이션즈, 사이버 사고로 일부 인터넷 및 TV 고객 피해 입었다고 밝혀",
       "summary_ko": ""
     },
     {
       "title": "US fire truck maker struggles to clear backlog despite expansion",
       "link": "https://www.investing.com/news/economic-indicators/us-fire-truck-maker-struggles-to-clear-backlog-despite-expansion-5104142",
       "summary": "",
-      "title_ko": "",
+      "title_ko": "미국 소방차 제조업체, 확장에도 불구하고 밀린 주문 처리 어려움 겪어",
       "summary_ko": ""
     },
     {
       "title": "Tokyo CPI inflation hits 18-mth high in Dec after BOJ hikes rates",
       "link": "https://www.investing.com/news/economic-indicators/tokyo-cpi-inflation-hits-18mth-high-in-dec-after-boj-hikes-rates-5104054",
       "summary": "",
-      "title_ko": "",
+      "title_ko": "일본은행의 금리 인상 후 도쿄 소비자물가지수(CPI) 인플레이션이 12월에 18개월 만에 최고치를 기록했습니다.",
       "summary_ko": ""
     },
     {
       "title": "US weekly jobless claims unchanged at historically low levels",
       "link": "https://www.investing.com/news/economic-indicators/us-weekly-jobless-claims-unchanged-at-historically-low-levels-5102428",
       "summary": "",
-      "title_ko": "",
+      "title_ko": "미국 주간 실업수당 청구 건수, 사상 최저 수준에서 변동 없이 유지",
       "summary_ko": ""
     },
     {
       "title": "Natural gas storage dips below forecast, signals rising demand",
       "link": "https://www.investing.com/news/economic-indicators/natural-gas-storage-dips-below-forecast-signals-rising-demand-93CH-5102674",
       "summary": "",
-      "title_ko": "",
+      "title_ko": "천연가스 비축량이 예상치를 하회하며 수요 증가 신호",
       "summary_ko": ""
     }
   ]

@@ -1,32 +1,39 @@
 {
-  "updated_at_utc": "2026-12-26 08:17:48 UTC",
+  "updated_at_utc": "2026-12-26 15:05:38 UTC",
   "items": [
+    {
+      "title": "KPMG approves funding package for Australian business amid audit scandal",
+      "link": "https://www.investing.com/news/stock-market-news/kpmg-approves-funding-package-for-australian-business-amid-audit-scandal-5104150",
+      "summary": "",
+      "title_ko": "KPMG, 감사 스캔들 속에서 호주 사업부에 대한 자금 지원 패키지 승인",
+      "summary_ko": ""
+    },
+    {
+      "title": "Italy’s Nexi says card data relating to 42,000 transactions affected in hack",
+      "link": "https://www.investing.com/news/stock-market-news/hackers-stole-payment-data-in-cyber-incident-at-italys-nexi-company-blog-says-5104107",
+      "summary": "",
+      "title_ko": "이탈리아의 넥시(Nexi), 해킹으로 42,000건의 거래와 관련된 카드 정보가 유출되었다고 밝혀",
+      "summary_ko": ""
+    },
+    {
+      "title": "Japan Airlines, ANA cancel 117 flights amid Japan snowstorm",
+      "link": "https://www.investing.com/news/stock-market-news/japan-airlines-ana-cancel-117-flights-amid-japan-snowstorm-5104136",
+      "summary": "",
+      "title_ko": "일본항공, 전일본공수, 폭설로 인해 117편의 항공편 결항",
+      "summary_ko": ""
+    },
     {
       "title": "China’s lab-grown diamond boom, fading demand squeeze global industry",
       "link": "https://www.investing.com/news/stock-market-news/chinas-labgrown-diamond-boom-fading-demand-squeeze-global-industry-5104127",
       "summary": "",
-      "title_ko": "중국의 랩그로운 다이아몬드 붐, 수요 감소로 인한 글로벌 산업 위축",
+      "title_ko": "중국의 실험실에서 재배한 다이아몬드 붐, 수요 감소로 인한 글로벌 산업 위축",
       "summary_ko": ""
     },
     {
-      "title": "Russia stocks higher at close of trade; MOEX Russia Index up 1.08%",
-      "link": "https://www.investing.com/news/stock-market-news/russia-stocks-higher-at-close-of-trade-moex-russia-index-up-108-5104120",
+      "title": "US fire truck maker struggles to clear backlog despite expansion",
+      "link": "https://www.investing.com/news/economic-indicators/us-fire-truck-maker-struggles-to-clear-backlog-despite-expansion-5104142",
       "summary": "",
-      "title_ko": "러시아 주식, 장 마감 시 상승 마감. MOEX 러시아 지수 1.08% 상승",
-      "summary_ko": ""
-    },
-    {
-      "title": "Trump to sign bill restricting China’s access to AI chips; Beijing threatens retaliation",
-      "link": "https://www.investing.com/news/stock-market-news/trump-to-sign-chip-export-controls-into-law-soon-nbc-news-reports-5103996",
-      "summary": "",
-      "title_ko": "트럼프 대통령, 중국의 AI 칩 접근 제한 법안에 서명 예정. 베이징, 보복 조치 경고",
-      "summary_ko": ""
-    },
-    {
-      "title": "Goods trade balance and retail inventories among key data due Monday",
-      "link": "https://www.investing.com/news/stock-market-news/goods-trade-balance-and-retail-inventories-among-key-data-due-monday-93CH-5104111",
-      "summary": "",
-      "title_ko": "월요일에 발표될 주요 데이터 중 상품 무역 수지 및 소매 재고",
+      "title_ko": "미국 소방차 제조업체, 확장에도 불구하고 밀린 주문 처리에 어려움 겪어",
       "summary_ko": ""
     },
     {
@@ -48,13 +55,6 @@
       "link": "https://www.investing.com/news/economic-indicators/natural-gas-storage-dips-below-forecast-signals-rising-demand-93CH-5102674",
       "summary": "",
       "title_ko": "천연가스 비축량이 예상치를 하회하며 수요 증가 신호",
-      "summary_ko": ""
-    },
-    {
-      "title": "Global investors grow more bullish on China, fret tech disruptions, Teneo survey shows",
-      "link": "https://www.investing.com/news/economic-indicators/global-investors-grow-more-bullish-on-china-fret-tech-disruptions-teneo-survey-shows-5101966",
-      "summary": "",
-      "title_ko": "테네오 설문조사 결과, 글로벌 투자자들이 중국에 대해 더욱 낙관적이며 기술적 혼란을 우려하는 것으로 나타남",
       "summary_ko": ""
     }
   ]

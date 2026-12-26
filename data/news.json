@@ -1,6 +1,13 @@
 {
-  "updated_at_utc": "2026-12-25 21:27:10 UTC",
+  "updated_at_utc": "2026-12-26 01:32:56 UTC",
   "items": [
+    {
+      "title": "Russia stocks higher at close of trade; MOEX Russia Index up 1.08%",
+      "link": "https://www.investing.com/news/stock-market-news/russia-stocks-higher-at-close-of-trade-moex-russia-index-up-108-5104120",
+      "summary": "",
+      "title_ko": "러시아 주식, 장 마감 시 상승. MOEX 러시아 지수 1.08% 상승",
+      "summary_ko": ""
+    },
     {
       "title": "Trump to sign bill restricting China’s access to AI chips; Beijing threatens retaliation",
       "link": "https://www.investing.com/news/stock-market-news/trump-to-sign-chip-export-controls-into-law-soon-nbc-news-reports-5103996",
@@ -12,7 +19,7 @@
       "title": "Goods trade balance and retail inventories among key data due Monday",
       "link": "https://www.investing.com/news/stock-market-news/goods-trade-balance-and-retail-inventories-among-key-data-due-monday-93CH-5104111",
       "summary": "",
-      "title_ko": "월요일에 발표 예정인 주요 지표 중 상품 무역 수지 및 소매 재고",
+      "title_ko": "월요일에 발표될 주요 데이터 중 상품 무역 수지와 소매 재고",
       "summary_ko": ""
     },
     {
@@ -20,13 +27,6 @@
       "link": "https://www.investing.com/news/stock-market-news/hackers-stole-payment-data-in-cyber-incident-at-italys-nexi-company-blog-says-5104107",
       "summary": "",
       "title_ko": "이탈리아 넥시(Nexi)의 사이버 사고로 해커들이 결제 데이터를 도난당했다고 회사 블로그에 게시됨",
-      "summary_ko": ""
-    },
-    {
-      "title": "Israel stocks lower at close of trade; TA 35 down 0.82%",
-      "link": "https://www.investing.com/news/stock-market-news/israel-stocks-lower-at-close-of-trade-ta-35-down-082-5104103",
-      "summary": "",
-      "title_ko": "이스라엘 주식, 장 마감 시 하락. TA 35 지수 0.82% 하락",
       "summary_ko": ""
     },
     {
@@ -40,7 +40,7 @@
       "title": "US weekly jobless claims unchanged at historically low levels",
       "link": "https://www.investing.com/news/economic-indicators/us-weekly-jobless-claims-unchanged-at-historically-low-levels-5102428",
       "summary": "",
-      "title_ko": "미국 주간 실업수당 청구 건수, 사상 최저 수준에서 변동 없음",
+      "title_ko": "미국 주간 실업수당 청구 건수, 사상 최저 수준에서 변동 없이 유지",
       "summary_ko": ""
     },
     {
@@ -54,7 +54,7 @@
       "title": "Global investors grow more bullish on China, fret tech disruptions, Teneo survey shows",
       "link": "https://www.investing.com/news/economic-indicators/global-investors-grow-more-bullish-on-china-fret-tech-disruptions-teneo-survey-shows-5101966",
       "summary": "",
-      "title_ko": "테네오 설문조사 결과, 글로벌 투자자들이 중국에 대해 더욱 낙관적이며 기술적 혼란을 우려하는 것으로 나타남",
+      "title_ko": "테네오 설문조사 결과, 글로벌 투자자들의 중국에 대한 낙관론이 커지고 있으며 기술적 혼란에 대한 우려가 있는 것으로 나타남",
       "summary_ko": ""
     }
   ]

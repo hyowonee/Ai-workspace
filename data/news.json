@@ -1,32 +1,46 @@
 {
-  "updated_at_utc": "2026-12-28 01:29:32 UTC",
+  "updated_at_utc": "2026-12-28 08:46:18 UTC",
   "items": [
     {
-      "title": "Electrolux says cyberattack on Australian online stores may impact 18,000 customers",
-      "link": "https://www.investing.com/news/stock-market-news/electrolux-says-cyberattack-on-australian-online-stores-may-impact-18000-customers-5104197",
+      "title": "European shares muted as energy gains offset tech losses",
+      "link": "https://www.investing.com/news/stock-market-news/european-shares-muted-as-energy-gains-offset-tech-losses-5104287",
       "summary": "",
-      "title_ko": "일렉트로룩스, 호주 온라인 스토어에 대한 사이버 공격으로 18,000명의 고객이 피해를 입을 수 있다고 밝혀",
+      "title_ko": "에너지 부문 상승이 기술주 하락을 상쇄하면서 유럽 증시 보합세",
       "summary_ko": ""
     },
     {
-      "title": "Maybank Singapore cyber incident leads to unauthorised transfers",
-      "link": "https://www.investing.com/news/stock-market-news/maybank-singapore-cyber-incident-leads-to-unauthorised-transfers-5104227",
+      "title": "Trump calls Taiwan part of China in social media post",
+      "link": "https://www.investing.com/news/stock-market-news/trump-calls-taiwan-part-of-china-in-social-media-post-5104249",
       "summary": "",
-      "title_ko": "Maybank Singapore 사이버 사고로 인한 무단 이체 발생",
+      "title_ko": "트럼프, 소셜 미디어 게시물에서 대만을 중국의 일부라고 언급",
       "summary_ko": ""
     },
     {
-      "title": "Musk says SpaceX will transfer two shares to claimed US child accounts",
-      "link": "https://www.investing.com/news/stock-market-news/musk-says-spacex-will-transfer-two-shares-to-claimed-us-child-accounts-5104177",
+      "title": "European shares edge up toward 1-month highs, bucking global tech slide",
+      "link": "https://www.investing.com/news/stock-market-news/european-shares-edge-up-toward-1month-highs-bucking-global-tech-slide-5104273",
       "summary": "",
-      "title_ko": "머스크, SpaceX가 청구된 미국 아동 계좌로 주식 2주를 이체할 것이라고 밝힘",
+      "title_ko": "유럽 주식, 글로벌 기술주 하락세에 맞서 한 달 만에 최고치로 상승",
       "summary_ko": ""
     },
     {
-      "title": "Switzerland’s Rieter to cut 100 jobs at Heinsberg plant in Germany",
-      "link": "https://www.investing.com/news/stock-market-news/switzerlands-rieter-to-cut-100-jobs-at-heinsberg-plant-in-germany-5104198",
+      "title": "Why is Dolphin Drilling stock climbing today?",
+      "link": "https://www.investing.com/news/stock-market-news/why-is-dolphin-drilling-stock-climbing-today-93CH-5104282",
       "summary": "",
-      "title_ko": "스위스의 리터, 독일 하인스베르크 공장에서 100명 감원",
+      "title_ko": "오늘 Dolphin Drilling 주가가 상승하는 이유는 무엇인가요?",
+      "summary_ko": ""
+    },
+    {
+      "title": "German job market set to stay ’lacklustre’ in 2027, says labour office head",
+      "link": "https://www.investing.com/news/economic-indicators/german-job-market-set-to-stay-lacklustre-in-2027-says-labour-office-head-5104240",
+      "summary": "",
+      "title_ko": "독일 고용청장, 2027년까지 독일 고용 시장 '침체' 지속 전망",
+      "summary_ko": ""
+    },
+    {
+      "title": "China’s industrial profit growth slows to 3-month low in November as demand stays weak",
+      "link": "https://www.investing.com/news/economic-indicators/chinas-industrial-profits-rise-148-in-januarynovember-5104175",
+      "summary": "",
+      "title_ko": "수요 부진이 지속되면서 11월 중국 산업 이익 증가율이 3개월 만에 최저치로 하락",
       "summary_ko": ""
     },
     {
@@ -40,21 +54,7 @@
       "title": "Japan November factory output edges up 0.2% month-on-month",
       "link": "https://www.investing.com/news/economic-indicators/japan-november-factory-output-edges-up-02-monthonmonth-5104220",
       "summary": "",
-      "title_ko": "일본 11월 공장 생산량, 전월 대비 0.2% 증가",
-      "summary_ko": ""
-    },
-    {
-      "title": "China’s industrial profit growth slows to 3-month low in November as demand stays weak",
-      "link": "https://www.investing.com/news/economic-indicators/chinas-industrial-profits-rise-148-in-januarynovember-5104175",
-      "summary": "",
-      "title_ko": "수요 부진이 지속되면서 11월 중국 산업 이익 증가율이 3개월 만에 최저치로 하락",
-      "summary_ko": ""
-    },
-    {
-      "title": "US fire truck maker struggles to clear backlog despite expansion",
-      "link": "https://www.investing.com/news/economic-indicators/us-fire-truck-maker-struggles-to-clear-backlog-despite-expansion-5104142",
-      "summary": "",
-      "title_ko": "미국 소방차 제조업체, 확장에도 불구하고 밀린 주문 처리에 어려움 겪어",
+      "title_ko": "일본 11월 공장 생산량, 전월 대비 0.2% 소폭 증가",
       "summary_ko": ""
     }
   ]

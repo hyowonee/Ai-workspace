@@ -1,32 +1,46 @@
 {
-  "updated_at_utc": "2026-12-30 15:27:17 UTC",
+  "updated_at_utc": "2026-12-30 21:36:00 UTC",
   "items": [
     {
-      "title": "Explainer-What we know about the hack that hit Google’s AI models",
-      "link": "https://www.investing.com/news/stock-market-news/explainerwhat-we-know-about-the-hack-that-hit-googles-ai-models-5107504",
+      "title": "U.S. stocks lower at close of trade; Dow Jones Industrial Average down 0.98%",
+      "link": "https://www.investing.com/news/stock-market-news/us-stocks-lower-at-close-of-trade-dow-jones-industrial-average-down-098-5107985",
       "summary": "",
-      "title_ko": "설명 - Google의 AI 모델에 영향을 미친 해킹에 대해 우리가 알고 있는 것",
+      "title_ko": "미국 주식, 장 마감 시 하락. 다우존스 산업평균지수 0.98% 하락",
       "summary_ko": ""
     },
     {
-      "title": "Why is Cloudflare stock surging today?",
-      "link": "https://www.investing.com/news/stock-market-news/why-is-cloudflare-stock-surging-today-93CH-5107520",
+      "title": "Mexico stocks lower at close of trade; S&amp;P/BMV IPC down 0.13%",
+      "link": "https://www.investing.com/news/stock-market-news/mexico-stocks-lower-at-close-of-trade-spbmv-ipc-down-013-5107979",
       "summary": "",
-      "title_ko": "오늘 Cloudflare 주가가 급등한 이유는 무엇인가요?",
+      "title_ko": "멕시코 증시, 장 마감 시 하락. S&amp;P/BMV IPC 0.13% 하락",
       "summary_ko": ""
     },
     {
-      "title": "Morocco stocks higher at close of trade; Moroccan All Shares up 0.30%",
-      "link": "https://www.investing.com/news/stock-market-news/morocco-stocks-higher-at-close-of-trade-moroccan-all-shares-up-030-5107517",
+      "title": "Canada stocks lower at close of trade; S&amp;P/TSX Composite down 0.60%",
+      "link": "https://www.investing.com/news/stock-market-news/canada-stocks-lower-at-close-of-trade-sptsx-composite-down-060-5107968",
       "summary": "",
-      "title_ko": "모로코 주식, 장 마감 시 상승. 모로코 전체 주식 0.30% 상승",
+      "title_ko": "캐나다 주식, 장 마감 시 하락; S&amp;P/TSX 종합지수 0.60% 하락",
       "summary_ko": ""
     },
     {
-      "title": "Why is Akamai Technologies stock rallying today?",
-      "link": "https://www.investing.com/news/stock-market-news/why-is-akamai-technologies-stock-rallying-today-93CH-5107515",
+      "title": "Brazil stocks lower at close of trade; Bovespa down 0.07%",
+      "link": "https://www.investing.com/news/stock-market-news/brazil-stocks-lower-at-close-of-trade-bovespa-down-007-5107942",
       "summary": "",
-      "title_ko": "오늘 아카마이 테크놀로지스(Akamai Technologies) 주가가 상승하는 이유는 무엇인가요?",
+      "title_ko": "브라질 주식, 장 마감 시 하락. 보베스파 지수 0.07% 하락",
+      "summary_ko": ""
+    },
+    {
+      "title": "Judge says paid access to Trump’s social media posts likely unconstitutional",
+      "link": "https://www.investing.com/news/economic-indicators/judge-says-paid-access-to-trumps-social-media-posts-likely-unconstitutional-5106722",
+      "summary": "",
+      "title_ko": "판사, 트럼프 전 대통령의 소셜 미디어 게시물에 대한 유료 접근이 위헌일 가능성이 높다고 밝혀",
+      "summary_ko": ""
+    },
+    {
+      "title": "Crude Oil Inventories Surge, Exceeding Expectations",
+      "link": "https://www.investing.com/news/economic-indicators/crude-oil-inventories-surge-exceeding-expectations-93CH-5107541",
+      "summary": "",
+      "title_ko": "원유 재고량 급증, 예상치 초과",
       "summary_ko": ""
     },
     {
@@ -41,20 +55,6 @@
       "link": "https://www.investing.com/news/economic-indicators/italy-business-confidence-rises-in-december-consumer-morale-unexpectedly-falls-5107154",
       "summary": "",
       "title_ko": "이탈리아 소비자 신뢰지수, 4년 만에 최저치 기록... 기업 심리는 상승",
-      "summary_ko": ""
-    },
-    {
-      "title": "Spain’s December CPI falls to 3.5% as fuel prices drop",
-      "link": "https://www.investing.com/news/economic-indicators/spains-december-cpi-falls-to-35-as-fuel-prices-drop-93CH-5107151",
-      "summary": "",
-      "title_ko": "스페인 12월 소비자물가지수, 유가 하락에 따라 3.5%로 하락",
-      "summary_ko": ""
-    },
-    {
-      "title": "UK house-price growth grinds almost to a halt as London falls, Nationwide says",
-      "link": "https://www.investing.com/news/economic-indicators/uk-houseprice-growth-grinds-almost-to-a-halt-as-london-falls-nationwide-says-5107136",
-      "summary": "",
-      "title_ko": "네이션와이드, 런던 집값 하락으로 영국 집값 상승세가 거의 멈췄다고 밝혀",
       "summary_ko": ""
     }
   ]

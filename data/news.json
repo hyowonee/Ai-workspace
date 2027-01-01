@@ -1,39 +1,53 @@
 {
-  "updated_at_utc": "2026-12-31 23:14:45 UTC",
+  "updated_at_utc": "2027-01-01 03:55:27 UTC",
   "items": [
     {
-      "title": "Some loyal Gucci customers shun brand as company stands by CEO",
-      "link": "https://www.investing.com/news/stock-market-news/some-loyal-gucci-customers-shun-brand-as-company-stands-by-ceo-5108918",
+      "title": "Anthropic to audit data practices, vendor ties after privacy incidents",
+      "link": "https://www.investing.com/news/stock-market-news/anthropic-to-audit-data-practices-vendor-ties-after-privacy-incidents-5109633",
       "summary": "",
-      "title_ko": "일부 충성스러운 구찌 고객들이 CEO를 지지하는 회사에 반발하며 브랜드를 외면하고 있습니다.",
+      "title_ko": "Anthropic, 개인정보 보호 관련 사고 발생 후 데이터 처리 관행 및 공급업체와의 관계 감사",
       "summary_ko": ""
     },
     {
-      "title": "New York sued over children’s online safety law",
-      "link": "https://www.investing.com/news/stock-market-news/new-york-sued-over-childrens-online-safety-law-5109445",
+      "title": "China court declares Evergrande’s main property unit bankrupt",
+      "link": "https://www.investing.com/news/stock-market-news/china-court-declares-evergrandes-main-property-unit-bankrupt-5109618",
       "summary": "",
-      "title_ko": "뉴욕주, 아동 온라인 안전법 관련 소송 제기",
+      "title_ko": "중국 법원, 에버그란데의 주요 부동산 부문 파산 선고",
       "summary_ko": ""
     },
     {
-      "title": "Cybersecurity firm Datadog says partner network issue resolved after leaked employee credentials",
-      "link": "https://www.investing.com/news/stock-market-news/hackers-breached-datadog-system-and-accessed-partner-data-the-information-reports-5108996",
+      "title": "Factbox-S&amp;P 500 advances for 2026 despite losses in final four months",
+      "link": "https://www.investing.com/news/stock-market-news/factboxsp-500-advances-for-2026-despite-losses-in-final-four-months-5109546",
       "summary": "",
-      "title_ko": "사이버 보안 기업 Datadog, 유출된 직원 자격 증명 문제 이후 파트너 네트워크 문제 해결했다고 밝혀",
+      "title_ko": "팩트박스 - S&amp;P 500 지수는 마지막 4개월 동안의 하락에도 불구하고 2026년까지 상승할 전망",
       "summary_ko": ""
     },
     {
-      "title": "Canadian yields jump amid bond sell-off, 2-year yield soars over 70 bps in 2026",
-      "link": "https://www.investing.com/news/stock-market-news/canadian-yields-jump-amid-bond-selloff-2year-yield-soars-over-70-bps-in-2026-5109407",
+      "title": "Asia stocks 2026 roundup- Who led and who lagged as the AI trade dithered",
+      "link": "https://www.investing.com/news/stock-market-news/asia-stocks-2026-roundup-who-led-and-who-lagged-as-the-ai-trade-dithered-93CH-5109544",
       "summary": "",
-      "title_ko": "채권 매도세 속 캐나다 국채 수익률 급등, 2026년 만기 2년물 수익률 70bp 이상 급등",
+      "title_ko": "2026년 아시아 주식 시장 동향 - AI 관련 주식 시장이 주춤하는 가운데 선두와 후발 주자는?",
+      "summary_ko": ""
+    },
+    {
+      "title": "South Korea exports post best year in more than half a century on AI boom",
+      "link": "https://www.investing.com/news/economic-indicators/south-korea-exports-post-best-year-in-more-than-half-a-century-on-ai-boom-5109595",
+      "summary": "",
+      "title_ko": "한국, AI 호황에 힘입어 반세기 만에 최고의 수출 실적 기록",
+      "summary_ko": ""
+    },
+    {
+      "title": "South Korea trade surplus hits record high in Dec on strong exports",
+      "link": "https://www.investing.com/news/economic-indicators/south-korea-trade-surplus-hits-record-high-in-dec-on-strong-exports-5109581",
+      "summary": "",
+      "title_ko": "수출 호조에 힘입어 12월 한국의 무역수지 흑자 사상 최고치 기록",
       "summary_ko": ""
     },
     {
       "title": "US weekly jobless claims edge up from cyber-attack induced lows",
       "link": "https://www.investing.com/news/economic-indicators/us-weekly-jobless-claims-edged-up-last-week-5108778",
       "summary": "",
-      "title_ko": "사이버 공격으로 인한 최저치에서 소폭 상승한 미국의 주간 실업수당 청구 건수",
+      "title_ko": "미국 주간 실업수당 청구 건수, 사이버 공격으로 인한 최저치에서 소폭 상승",
       "summary_ko": ""
     },
     {
@@ -41,20 +55,6 @@
       "link": "https://www.investing.com/news/economic-indicators/natural-gas-storage-data-reveals-smallerthanexpected-drawdown-93CH-5108886",
       "summary": "",
       "title_ko": "천연가스 비축량 데이터, 예상보다 적은 감소량 보여줘",
-      "summary_ko": ""
-    },
-    {
-      "title": "Trump removes South Africa, Rwanda from duty-free trade program",
-      "link": "https://www.investing.com/news/economic-indicators/trump-ends-rwanda-and-south-africas-beneficiary-trade-status-from-january-1-5108454",
-      "summary": "",
-      "title_ko": "트럼프 대통령, 남아프리카공화국과 르완다를 무관세 무역 프로그램에서 제외",
-      "summary_ko": ""
-    },
-    {
-      "title": "U.S. Initial Jobless Claims Meet Expectations Amid Economic Uncertainty",
-      "link": "https://www.investing.com/news/economic-indicators/us-initial-jobless-claims-meet-expectations-amid-economic-uncertainty-93CH-5108748",
-      "summary": "",
-      "title_ko": "미국, 경제적 불확실성 속에서 실업수당 신규 신청 건수가 예상치에 부합",
       "summary_ko": ""
     }
   ]

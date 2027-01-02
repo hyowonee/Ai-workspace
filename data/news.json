@@ -1,6 +1,13 @@
 {
-  "updated_at_utc": "2027-01-01 20:16:32 UTC",
+  "updated_at_utc": "2027-01-02 01:27:31 UTC",
   "items": [
+    {
+      "title": "JetBlue flight lands in Florida with nose gear up",
+      "link": "https://www.investing.com/news/stock-market-news/jetblue-flight-lands-in-florida-with-nose-gear-up-5109725",
+      "summary": "",
+      "title_ko": "젯블루 항공편, 전방 랜딩 기어를 올린 채 플로리다에 착륙",
+      "summary_ko": ""
+    },
     {
       "title": "Manufacturing PMI and Fed’s Barr among economic events due Monday",
       "link": "https://www.investing.com/news/stock-market-news/manufacturing-pmi-and-feds-barr-among-economic-events-due-monday-93CH-5109714",
@@ -12,28 +19,21 @@
       "title": "Cisco best performing Dow 30 stock of 2026, while Nike is the worst",
       "link": "https://www.investing.com/news/stock-market-news/cisco-best-performing-dow-30-stock-of-2026-while-nike-is-the-worst-5109708",
       "summary": "",
-      "title_ko": "Cisco가 2026년 다우 30지수에서 가장 높은 성과를 보이는 주식인 반면, Nike는 가장 낮은 성과를 보입니다.",
+      "title_ko": "Cisco가 2026년 다우 30종목 중 가장 높은 성과를 낼 것이며, Nike가 가장 낮은 성과를 낼 것으로 예상됩니다.",
       "summary_ko": ""
     },
     {
       "title": "BYD ends 2026 as Brazil’s fourth-largest automaker, nearly doubling market share",
       "link": "https://www.investing.com/news/stock-market-news/byd-ends-2026-as-brazils-fourthlargest-automaker-nearly-doubling-market-share-5109707",
       "summary": "",
-      "title_ko": "BYD, 2026년 브라질 4위 자동차 제조업체로 마무리, 시장 점유율 거의 2배 증가",
-      "summary_ko": ""
-    },
-    {
-      "title": "Moderna easily the best S&amp;P 500 stock performer of 2026, Fair Isaac tops losers",
-      "link": "https://www.investing.com/news/stock-market-news/moderna-easily-the-best-sp-500-stock-performer-of-2026-fair-isaac-tops-losers-5109706",
-      "summary": "",
-      "title_ko": "모더나, 2026년 S&amp;P 500 지수에서 가장 우수한 주가 성과를 보일 것으로 예상되며, 페어 아이잭은 가장 부진한 성과를 보일 것으로 예상됩니다.",
+      "title_ko": "BYD, 2026년 브라질 4위 자동차 제조업체로 마감, 시장 점유율 거의 2배 증가",
       "summary_ko": ""
     },
     {
       "title": "South Korea exports post best year in more than half a century on AI boom",
       "link": "https://www.investing.com/news/economic-indicators/south-korea-exports-post-best-year-in-more-than-half-a-century-on-ai-boom-5109595",
       "summary": "",
-      "title_ko": "한국, AI 붐에 힘입어 반세기 만에 최고의 수출 실적 달성",
+      "title_ko": "한국, AI 호황에 힘입어 반세기 만에 최고의 수출 실적 기록",
       "summary_ko": ""
     },
     {

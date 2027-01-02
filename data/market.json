@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2027-01-01 20:16:32 UTC",
+  "updated_at_utc": "2027-01-02 01:27:31 UTC",
   "indices": {
     "spx": {
       "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=\"robots\" content=\"noindex": "(async()=>{const c=\"AAAAAGomHX0i4pyLvwXx9k2-P1qWTD29FA5MhSXgjT56-UkPn0XveazOS_U\"",
@@ -96,8 +96,8 @@
   },
   "fx": {
     "usdkrw": {
-      "rate": 1329.66746,
-      "time_last_update_utc": "Fri, 01 Jan 2027 00:02:31 +0000"
+      "rate": 1329.78456,
+      "time_last_update_utc": "Sat, 02 Jan 2027 00:02:31 +0000"
     }
   }
 }
